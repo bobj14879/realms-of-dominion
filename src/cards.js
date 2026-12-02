@@ -1,0 +1,53 @@
+// Stable card IDs are the save-file contract. Never recycle IDs after release.
+export const VERSION='0.1.0';
+export const COLORS={R:{name:'Red',identity:'Aggression, haste, direct damage',hex:'#d76a4c'},G:{name:'Green',identity:'Growth, resilience, territorial control',hex:'#70b887'},W:{name:'White',identity:'Order and protection'},U:{name:'Blue',identity:'Knowledge and control'},B:{name:'Black',identity:'Sacrifice and attrition'},P:{name:'Purple',identity:'Arcane manipulation'},O:{name:'Orange',identity:'Industry and invention'},T:{name:'Teal',identity:'Adaptation and tides'},N:{name:'Neutral',identity:'Shared tools',hex:'#b9a78b'}};
+const cards=[];
+function add(id,name,type,cost,power,hp,ability,text,rarity='Common'){cards.push({id,name,color:id[0],type,cost,power,hp,ability,text,rarity,art:`/art/${id}.svg`});}
+const unit=(id,n,c,p,h,a,t,r)=>add(id,n,'Unit',c,p,h,a,t,r);
+const spell=(id,n,c,a,t,r)=>add(id,n,'Spell',c,0,0,a,t,r);
+const relic=(id,n,c,a,t,r)=>add(id,n,'Relic',c,0,0,a,t,r);
+const res=(id,n)=>add(id,n,'Resource',0,0,0,'basic','Basic. Play once per turn; produces one resource of its color each turn.');
+unit('R001','Ember Raider',1,2,1,'haste','Haste: can move and attack on arrival.');
+unit('R002','Cinder Imp',1,1,2,'burnEntry','On arrival, deal 1 damage to the enemy capital.');
+unit('R003','Ashfang Hound',2,3,2,'haste','Haste.');
+unit('R004','Flameguard',2,2,3,'guardian','Guardian: must be targeted first in its territory.');
+unit('R005','Warborn Berserker',3,4,2,'none','An aggressive frontline fighter.');
+unit('R006','Scorch Archer',3,2,3,'ranged','Can attack units in adjacent territories.');
+unit('R007','Magma Brute',4,5,4,'none','Heavy assault unit.','Uncommon');
+unit('R008','Emberwing Drake',5,4,4,'haste','Haste.','Rare');
+unit('R009','Inferno Colossus',7,7,7,'burnEntry','On arrival, deal 1 damage to the enemy capital.','Rare');
+spell('R010','Firebolt',2,'damage3','Deal 3 damage to an enemy unit or capital.');
+spell('R011','Flame Surge',2,'buff2','Give a friendly unit +2 attack this turn.');
+spell('R012','Scorched Earth',4,'sweep','Deal 2 damage to every enemy unit in a chosen territory.','Uncommon');
+spell('R013','Forced March',1,'march','Ready a friendly unit and grant one additional move.');
+spell('R014','Incinerate',4,'damage5','Deal 5 damage to an enemy unit or capital.','Rare');
+relic('R015','War Drums',3,'drums','Your units have +1 attack when attacking.','Uncommon');
+relic('R016','Burning Banner',3,'banner','At Production, deal 1 damage to the enemy capital.','Uncommon');
+res('R017','Emberstone');
+add('R018','Kael, the Ember Tyrant','Commander',5,5,4,'haste','Cost: 3RR. Haste. Starts in the command zone.','Legendary');
+unit('G001','Mossling',1,1,3,'none','A resilient young forest spirit.');
+unit('G002','Grove Scout',1,1,2,'haste','Haste.');
+unit('G003','Thornback Wolf',2,3,2,'none','A territorial hunter.');
+unit('G004','Barkhide Guardian',2,1,5,'guardian','Guardian.');
+unit('G005','Wildwood Druid',3,2,3,'druid','Produces one extra resource each Production while alive.');
+unit('G006','Ironroot Beast',3,3,4,'none','A sturdy territorial defender.');
+unit('G007','Ancient Treant',4,3,6,'guardian','Guardian.','Uncommon');
+unit('G008','Verdant Wurm',5,6,5,'none','A massive siege creature.','Rare');
+unit('G009','Bloomscale Hydra',7,6,8,'regen','Restore 2 health at Preparation.','Rare');
+spell('G010','Root Snare',2,'snare','Prevent an enemy unit from moving on its next turn.');
+spell('G011','Nature’s Embrace',2,'heal4','Restore 4 health to a friendly unit or your capital.');
+spell('G012','Wild Growth',2,'grow','Gain one permanent resource source.','Uncommon');
+spell('G013','Thorn Volley',3,'damage3','Deal 3 damage to an enemy unit or capital.');
+spell('G014','Forest Awakening',4,'fortify','Give every friendly unit +1 maximum and current health.','Rare');
+relic('G015','Grove Totem',3,'totem','At Production, restore 2 health to your capital.','Uncommon');
+relic('G016','Heart of the Wild',3,'heart','At Production, gain one extra resource.','Uncommon');
+res('G017','Groveheart');
+add('G018','Thalara, the Rootwarden','Commander',5,3,6,'guardian','Cost: 3GG. Guardian. Starts in the command zone.','Legendary');
+unit('N001','Frontier Mercenary',2,2,2,'none','A blade for either realm.');
+unit('N002','Watchtower Sentinel',3,2,4,'guardian','Guardian.');
+spell('N003','Supply Caravan',2,'draw2','Draw two cards.');
+relic('N004','Dominion Standard',3,'standard','At Production, gain one resource if you control a frontier territory.');
+export const CARDS=Object.freeze(Object.fromEntries(cards.map(c=>[c.id,Object.freeze(c)])));
+export const TERRITORIES=[{name:'Western Citadel',kind:'capital',owner:0},{name:'Ashen Crossing',kind:'frontier'},{name:'The Crossroads',kind:'frontier'},{name:'Verdant Pass',kind:'frontier'},{name:'Eastern Citadel',kind:'capital',owner:1}];
+export function starter(color){const ids=cards.filter(c=>(c.color===color||c.color==='N')&&c.type!=='Commander'&&c.type!=='Resource').map(c=>c.id);return {name:color==='R'?'Ember Host':'Verdant Vanguard',commander:color+'018',cards:[...ids,...Array(29-ids.length).fill(color+'017')]};}
+export function validateDeck(d){if(!d||typeof d.name!=='string'||!d.name.trim()||d.name.length>40)throw Error('Deck name must be 1–40 characters.');const cmd=CARDS[d.commander];if(cmd?.type!=='Commander')throw Error('Choose a commander.');if(!Array.isArray(d.cards)||d.cards.length!==29)throw Error('Deck needs 29 cards plus commander.');const seen=new Set();for(const id of d.cards){const c=CARDS[id];if(!c||c.type==='Commander'||(c.color!==cmd.color&&c.color!=='N'))throw Error('Card violates commander color identity.');if(c.type!=='Resource'&&seen.has(id))throw Error('Only basic resources may repeat.');seen.add(id);}return {name:d.name.trim(),commander:d.commander,cards:[...d.cards]};}
