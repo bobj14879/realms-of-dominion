@@ -1,0 +1,2 @@
+# Database
+`public.rod_state` stores `id=alpha`, revision and JSON payload with schema 1, users, sessions and rooms. No v0.3.1 SQL migration. Password hashes/salts and session token hashes are server-only. Server compares revision before committing. Back up the payload before release; never run destructive initialization. New matches use rulesetVersion 0.3.1; previous snapshots remain in database and are read-only. Old personal decks are not overwritten. Local guest decks and v031 match snapshots live in browser localStorage.

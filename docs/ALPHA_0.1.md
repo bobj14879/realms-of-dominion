@@ -1,0 +1,2 @@
+# First Battlefield reconciliation
+The original 40 card definitions and exact starter recipes have been restored in `src/cards.js`; canonical battlefield, capital movement/combat, economy and seven-card cleanup are in `src/game.js`. v0.2 timing and v0.3 commander systems supersede immediate resolution and single commander casting from the original 0.1 release. See `ROADMAP_RECONCILIATION.md`, `GAME_RULES.md` and `tests/roadmap.test.js` for current rules and verification.

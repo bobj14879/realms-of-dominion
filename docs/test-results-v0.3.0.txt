@@ -1,0 +1,656 @@
+
+> realms-of-dominion@0.3.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: all 154 card and token art paths resolve locally
+ok 1 - all 154 card and token art paths resolve locally
+  ---
+  duration_ms: 28.324124
+  type: 'test'
+  ...
+# Subtest: 150 unique cards, exact 10 commander presets and format validation
+ok 2 - 150 unique cards, exact 10 commander presets and format validation
+  ---
+  duration_ms: 6.96945
+  type: 'test'
+  ...
+# Subtest: mulligan private decisions, free redraw and bottom card, saved pending choice
+ok 3 - mulligan private decisions, free redraw and bottom card, saved pending choice
+  ---
+  duration_ms: 3.85164
+  type: 'test'
+  ...
+# Subtest: commander tax, atomic insufficient payment, return and recast
+ok 4 - commander tax, atomic insufficient payment, return and recast
+  ---
+  duration_ms: 3.341264
+  type: 'test'
+  ...
+# Subtest: reserve reduction never reduces below colored cost; decline is not repeated
+ok 5 - reserve reduction never reduces below colored cost; decline is not repeated
+  ---
+  duration_ms: 0.724745
+  type: 'test'
+  ...
+# Subtest: 21 commander combat damage defeats with positive health; attack ability not counted
+ok 6 - 21 commander combat damage defeats with positive health; attack ability not counted
+  ---
+  duration_ms: 1.381129
+  type: 'test'
+  ...
+# Subtest: legend choice retains selected unit, opponent copy does not count
+ok 7 - legend choice retains selected unit, opponent copy does not count
+  ---
+  duration_ms: 1.544298
+  type: 'test'
+  ...
+# Subtest: Elaria generates exactly one bonus token per turn
+ok 8 - Elaria generates exactly one bonus token per turn
+  ---
+  duration_ms: 1.846906
+  type: 'test'
+  ...
+# Subtest: Sylva responds to counters once per turn; rapid bloom and shield work
+ok 9 - Sylva responds to counters once per turn; rapid bloom and shield work
+  ---
+  duration_ms: 0.879942
+  type: 'test'
+  ...
+# Subtest: Last Spark additional cost and Varek trigger
+ok 10 - Last Spark additional cost and Varek trigger
+  ---
+  duration_ms: 1.148945
+  type: 'test'
+  ...
+# Subtest: draw then discard is an owner-only persisted choice
+ok 11 - draw then discard is an owner-only persisted choice
+  ---
+  duration_ms: 1.489104
+  type: 'test'
+  ...
+# Subtest: resource artifact and Bounty of the Land deploy exhausted basics
+ok 12 - resource artifact and Bounty of the Land deploy exhausted basics
+  ---
+  duration_ms: 1.222586
+  type: 'test'
+  ...
+# Subtest: v0.3 R031 Ashfield Recruit: cast, cost rejection, resolve
+ok 13 - v0.3 R031 Ashfield Recruit: cast, cost rejection, resolve
+  ---
+  duration_ms: 1.024218
+  type: 'test'
+  ...
+# Subtest: v0.3 R032 Coalblade Duelist: cast, cost rejection, resolve
+ok 14 - v0.3 R032 Coalblade Duelist: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.551872
+  type: 'test'
+  ...
+# Subtest: v0.3 R033 Cinder Courier: cast, cost rejection, resolve
+ok 15 - v0.3 R033 Cinder Courier: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.883314
+  type: 'test'
+  ...
+# Subtest: v0.3 R034 Flamefront Veteran: cast, cost rejection, resolve
+ok 16 - v0.3 R034 Flamefront Veteran: cast, cost rejection, resolve
+  ---
+  duration_ms: 1.137022
+  type: 'test'
+  ...
+# Subtest: v0.3 R035 Ember Sapper: cast, cost rejection, resolve
+ok 17 - v0.3 R035 Ember Sapper: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.5167
+  type: 'test'
+  ...
+# Subtest: v0.3 R036 Ash Legion Drummer: cast, cost rejection, resolve
+ok 18 - v0.3 R036 Ash Legion Drummer: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.396487
+  type: 'test'
+  ...
+# Subtest: v0.3 R037 Charhound Packmaster: cast, cost rejection, resolve
+ok 19 - v0.3 R037 Charhound Packmaster: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.678237
+  type: 'test'
+  ...
+# Subtest: v0.3 R038 Molten Scavenger: cast, cost rejection, resolve
+ok 20 - v0.3 R038 Molten Scavenger: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.40201
+  type: 'test'
+  ...
+# Subtest: v0.3 R039 Borderfire Scout: cast, cost rejection, resolve
+ok 21 - v0.3 R039 Borderfire Scout: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.448389
+  type: 'test'
+  ...
+# Subtest: v0.3 R040 Pyreblade Champion: cast, cost rejection, resolve
+ok 22 - v0.3 R040 Pyreblade Champion: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.427517
+  type: 'test'
+  ...
+# Subtest: v0.3 R041 Furnace Behemoth: cast, cost rejection, resolve
+ok 23 - v0.3 R041 Furnace Behemoth: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.464533
+  type: 'test'
+  ...
+# Subtest: v0.3 R042 Ashen Bulwark: cast, cost rejection, resolve
+ok 24 - v0.3 R042 Ashen Bulwark: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.353943
+  type: 'test'
+  ...
+# Subtest: v0.3 R043 Flare Adept: cast, cost rejection, resolve
+ok 25 - v0.3 R043 Flare Adept: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.470169
+  type: 'test'
+  ...
+# Subtest: v0.3 R044 Crimson Trailblazer: cast, cost rejection, resolve
+ok 26 - v0.3 R044 Crimson Trailblazer: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.918106
+  type: 'test'
+  ...
+# Subtest: v0.3 R045 Emberfall Giant: cast, cost rejection, resolve
+ok 27 - v0.3 R045 Emberfall Giant: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.562098
+  type: 'test'
+  ...
+# Subtest: v0.3 R046 Ignite: cast, cost rejection, resolve
+ok 28 - v0.3 R046 Ignite: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.297535
+  type: 'test'
+  ...
+# Subtest: v0.3 R047 Desperate Flare: cast, cost rejection, resolve
+ok 29 - v0.3 R047 Desperate Flare: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.420236
+  type: 'test'
+  ...
+# Subtest: v0.3 R048 Searing Interruption: cast, cost rejection, resolve
+ok 30 - v0.3 R048 Searing Interruption: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.312808
+  type: 'test'
+  ...
+# Subtest: v0.3 R049 Ashen Rally: cast, cost rejection, resolve
+ok 31 - v0.3 R049 Ashen Rally: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.348921
+  type: 'test'
+  ...
+# Subtest: v0.3 R050 Scorching Volley: cast, cost rejection, resolve
+ok 32 - v0.3 R050 Scorching Volley: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.326891
+  type: 'test'
+  ...
+# Subtest: v0.3 R051 Last Spark: cast, cost rejection, resolve
+ok 33 - v0.3 R051 Last Spark: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.394688
+  type: 'test'
+  ...
+# Subtest: v0.3 R052 Fires of Resolve: cast, cost rejection, resolve
+ok 34 - v0.3 R052 Fires of Resolve: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.309206
+  type: 'test'
+  ...
+# Subtest: v0.3 R053 Crimson Bargain: cast, cost rejection, resolve
+ok 35 - v0.3 R053 Crimson Bargain: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.390528
+  type: 'test'
+  ...
+# Subtest: v0.3 R054 Blazing Advance: cast, cost rejection, resolve
+ok 36 - v0.3 R054 Blazing Advance: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.401803
+  type: 'test'
+  ...
+# Subtest: v0.3 R055 Ember Ambush: cast, cost rejection, resolve
+ok 37 - v0.3 R055 Ember Ambush: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.477003
+  type: 'test'
+  ...
+# Subtest: v0.3 R056 Warfront Anthem: cast, cost rejection, resolve
+ok 38 - v0.3 R056 Warfront Anthem: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.245933
+  type: 'test'
+  ...
+# Subtest: v0.3 R057 Pyre Covenant: cast, cost rejection, resolve
+ok 39 - v0.3 R057 Pyre Covenant: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.598783
+  type: 'test'
+  ...
+# Subtest: v0.3 R058 Marshal’s Standard: cast, cost rejection, resolve
+ok 40 - v0.3 R058 Marshal’s Standard: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.255769
+  type: 'test'
+  ...
+# Subtest: v0.3 R059 Cinder Reservoir: cast, cost rejection, resolve
+ok 41 - v0.3 R059 Cinder Reservoir: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.197617
+  type: 'test'
+  ...
+# Subtest: v0.3 R060 Flamebound Sigil: cast, cost rejection, resolve
+ok 42 - v0.3 R060 Flamebound Sigil: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.176235
+  type: 'test'
+  ...
+# Subtest: v0.3 R061 Varek, Ash Legion Marshal: cast, cost rejection, resolve
+ok 43 - v0.3 R061 Varek, Ash Legion Marshal: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.337788
+  type: 'test'
+  ...
+# Subtest: v0.3 R062 Seryn, the Living Flame: cast, cost rejection, resolve
+ok 44 - v0.3 R062 Seryn, the Living Flame: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.311192
+  type: 'test'
+  ...
+# Subtest: v0.3 R063 Drom, Breaker of Borders: cast, cost rejection, resolve
+ok 45 - v0.3 R063 Drom, Breaker of Borders: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.338387
+  type: 'test'
+  ...
+# Subtest: v0.3 R064 Azhara, the Crimson Fang: cast, cost rejection, resolve
+ok 46 - v0.3 R064 Azhara, the Crimson Fang: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.362711
+  type: 'test'
+  ...
+# Subtest: v0.3 G031 Seedling Tender: cast, cost rejection, resolve
+ok 47 - v0.3 G031 Seedling Tender: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.235337
+  type: 'test'
+  ...
+# Subtest: v0.3 G032 Fernpath Scout: cast, cost rejection, resolve
+ok 48 - v0.3 G032 Fernpath Scout: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.199913
+  type: 'test'
+  ...
+# Subtest: v0.3 G033 Rootwall Defender: cast, cost rejection, resolve
+ok 49 - v0.3 G033 Rootwall Defender: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.413346
+  type: 'test'
+  ...
+# Subtest: v0.3 G034 Mossback Elk: cast, cost rejection, resolve
+ok 50 - v0.3 G034 Mossback Elk: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.221435
+  type: 'test'
+  ...
+# Subtest: v0.3 G035 Sapling Shepherd: cast, cost rejection, resolve
+ok 51 - v0.3 G035 Sapling Shepherd: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.233601
+  type: 'test'
+  ...
+# Subtest: v0.3 G036 Oakheart Forager: cast, cost rejection, resolve
+ok 52 - v0.3 G036 Oakheart Forager: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.232779
+  type: 'test'
+  ...
+# Subtest: v0.3 G037 Thornbark Sentinel: cast, cost rejection, resolve
+ok 53 - v0.3 G037 Thornbark Sentinel: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.221505
+  type: 'test'
+  ...
+# Subtest: v0.3 G038 Wildseed Oracle: cast, cost rejection, resolve
+ok 54 - v0.3 G038 Wildseed Oracle: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.751612
+  type: 'test'
+  ...
+# Subtest: v0.3 G039 Rootweave Shaper: cast, cost rejection, resolve
+ok 55 - v0.3 G039 Rootweave Shaper: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.303364
+  type: 'test'
+  ...
+# Subtest: v0.3 G040 Elder of the Canopy: cast, cost rejection, resolve
+ok 56 - v0.3 G040 Elder of the Canopy: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.728146
+  type: 'test'
+  ...
+# Subtest: v0.3 G041 Verdant Mammoth: cast, cost rejection, resolve
+ok 57 - v0.3 G041 Verdant Mammoth: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.300403
+  type: 'test'
+  ...
+# Subtest: v0.3 G042 Grovebound Stag: cast, cost rejection, resolve
+ok 58 - v0.3 G042 Grovebound Stag: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.203101
+  type: 'test'
+  ...
+# Subtest: v0.3 G043 Brambleguard: cast, cost rejection, resolve
+ok 59 - v0.3 G043 Brambleguard: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.189823
+  type: 'test'
+  ...
+# Subtest: v0.3 G044 Deepwood Giant: cast, cost rejection, resolve
+ok 60 - v0.3 G044 Deepwood Giant: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.438182
+  type: 'test'
+  ...
+# Subtest: v0.3 G045 Bloomhorn Beast: cast, cost rejection, resolve
+ok 61 - v0.3 G045 Bloomhorn Beast: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.230365
+  type: 'test'
+  ...
+# Subtest: v0.3 G046 Rapid Bloom: cast, cost rejection, resolve
+ok 62 - v0.3 G046 Rapid Bloom: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.203437
+  type: 'test'
+  ...
+# Subtest: v0.3 G047 Sheltering Vines: cast, cost rejection, resolve
+ok 63 - v0.3 G047 Sheltering Vines: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.332399
+  type: 'test'
+  ...
+# Subtest: v0.3 G048 Nature’s Respite: cast, cost rejection, resolve
+ok 64 - v0.3 G048 Nature’s Respite: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.450492
+  type: 'test'
+  ...
+# Subtest: v0.3 G049 Seedfall: cast, cost rejection, resolve
+ok 65 - v0.3 G049 Seedfall: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.232888
+  type: 'test'
+  ...
+# Subtest: v0.3 G050 Rooted Ambush: cast, cost rejection, resolve
+ok 66 - v0.3 G050 Rooted Ambush: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.21523
+  type: 'test'
+  ...
+# Subtest: v0.3 G051 Bounty of the Land: cast, cost rejection, resolve
+ok 67 - v0.3 G051 Bounty of the Land: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.319746
+  type: 'test'
+  ...
+# Subtest: v0.3 G052 Primal Growth: cast, cost rejection, resolve
+ok 68 - v0.3 G052 Primal Growth: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.354331
+  type: 'test'
+  ...
+# Subtest: v0.3 G053 Thorn Duel: cast, cost rejection, resolve
+ok 69 - v0.3 G053 Thorn Duel: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.715896
+  type: 'test'
+  ...
+# Subtest: v0.3 G054 Renewing Canopy: cast, cost rejection, resolve
+ok 70 - v0.3 G054 Renewing Canopy: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.239957
+  type: 'test'
+  ...
+# Subtest: v0.3 G055 Wildwood Migration: cast, cost rejection, resolve
+ok 71 - v0.3 G055 Wildwood Migration: cast, cost rejection, resolve
+  ---
+  duration_ms: 1.632018
+  type: 'test'
+  ...
+# Subtest: v0.3 G056 Grove Communion: cast, cost rejection, resolve
+ok 72 - v0.3 G056 Grove Communion: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.335389
+  type: 'test'
+  ...
+# Subtest: v0.3 G057 Blooming Frontier: cast, cost rejection, resolve
+ok 73 - v0.3 G057 Blooming Frontier: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.218731
+  type: 'test'
+  ...
+# Subtest: v0.3 G058 Rootstone Totem: cast, cost rejection, resolve
+ok 74 - v0.3 G058 Rootstone Totem: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.318476
+  type: 'test'
+  ...
+# Subtest: v0.3 G059 Verdant Heartwood: cast, cost rejection, resolve
+ok 75 - v0.3 G059 Verdant Heartwood: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.816397
+  type: 'test'
+  ...
+# Subtest: v0.3 G060 Guardian’s Oath: cast, cost rejection, resolve
+ok 76 - v0.3 G060 Guardian’s Oath: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.320036
+  type: 'test'
+  ...
+# Subtest: v0.3 G061 Elaria, Keeper of Seeds: cast, cost rejection, resolve
+ok 77 - v0.3 G061 Elaria, Keeper of Seeds: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.339795
+  type: 'test'
+  ...
+# Subtest: v0.3 G062 Brannik, the Deeproot: cast, cost rejection, resolve
+ok 78 - v0.3 G062 Brannik, the Deeproot: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.822502
+  type: 'test'
+  ...
+# Subtest: v0.3 G063 Sylva, the Evergrowing: cast, cost rejection, resolve
+ok 79 - v0.3 G063 Sylva, the Evergrowing: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.680973
+  type: 'test'
+  ...
+# Subtest: v0.3 G064 Orun, Shield of the Wild: cast, cost rejection, resolve
+ok 80 - v0.3 G064 Orun, Shield of the Wild: cast, cost rejection, resolve
+  ---
+  duration_ms: 1.055271
+  type: 'test'
+  ...
+# Subtest: v0.3 N011 Frontier Sellsword: cast, cost rejection, resolve
+ok 81 - v0.3 N011 Frontier Sellsword: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.413288
+  type: 'test'
+  ...
+# Subtest: v0.3 N012 Mapkeeper: cast, cost rejection, resolve
+ok 82 - v0.3 N012 Mapkeeper: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.63454
+  type: 'test'
+  ...
+# Subtest: v0.3 N013 Borderland Guard: cast, cost rejection, resolve
+ok 83 - v0.3 N013 Borderland Guard: cast, cost rejection, resolve
+  ---
+  duration_ms: 1.698908
+  type: 'test'
+  ...
+# Subtest: v0.3 N014 Ironframe Golem: cast, cost rejection, resolve
+ok 84 - v0.3 N014 Ironframe Golem: cast, cost rejection, resolve
+  ---
+  duration_ms: 1.34502
+  type: 'test'
+  ...
+# Subtest: v0.3 N015 Supply Caravan: cast, cost rejection, resolve
+ok 85 - v0.3 N015 Supply Caravan: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.991654
+  type: 'test'
+  ...
+# Subtest: v0.3 N016 Field Barricade: cast, cost rejection, resolve
+ok 86 - v0.3 N016 Field Barricade: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.649276
+  type: 'test'
+  ...
+# Subtest: v0.3 N017 Scouting Orders: cast, cost rejection, resolve
+ok 87 - v0.3 N017 Scouting Orders: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.468472
+  type: 'test'
+  ...
+# Subtest: v0.3 N018 Expedition Charter: cast, cost rejection, resolve
+ok 88 - v0.3 N018 Expedition Charter: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.626497
+  type: 'test'
+  ...
+# Subtest: v0.3 N019 Reinforcement Kit: cast, cost rejection, resolve
+ok 89 - v0.3 N019 Reinforcement Kit: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.339713
+  type: 'test'
+  ...
+# Subtest: v0.3 N020 Banner of the Vanguard: cast, cost rejection, resolve
+ok 90 - v0.3 N020 Banner of the Vanguard: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.565853
+  type: 'test'
+  ...
+# Subtest: v0.3 N021 Commander’s Reserve: cast, cost rejection, resolve
+ok 91 - v0.3 N021 Commander’s Reserve: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.34757
+  type: 'test'
+  ...
+# Subtest: v0.3 N022 Safe Passage: cast, cost rejection, resolve
+ok 92 - v0.3 N022 Safe Passage: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.526369
+  type: 'test'
+  ...
+# Subtest: 150 collectibles, 4 tokens, unchanged legal starters and variants
+ok 93 - 150 collectibles, 4 tokens, unchanged legal starters and variants
+  ---
+  duration_ms: 2.630648
+  type: 'test'
+  ...
+# Subtest: stack LIFO, priority passes reset, Barkskin saves targeted creature
+ok 94 - stack LIFO, priority passes reset, Barkskin saves targeted creature
+  ---
+  duration_ms: 2.08744
+  type: 'test'
+  ...
+# Subtest: resources special, off-turn mana, failed cost leaves hand unchanged
+ok 95 - resources special, off-turn mana, failed cost leaves hand unchanged
+  ---
+  duration_ms: 0.511036
+  type: 'test'
+  ...
+# Subtest: illegal target on resolution fizzles with cost paid
+ok 96 - illegal target on resolution fizzles with cost paid
+  ---
+  duration_ms: 0.759051
+  type: 'test'
+  ...
+# Subtest: shield absorbs damage, expiration clears damage and modifiers
+ok 97 - shield absorbs damage, expiration clears damage and modifiers
+  ---
+  duration_ms: 1.98681
+  type: 'test'
+  ...
+# Subtest: summon trigger, spark token expires, token not discarded
+ok 98 - summon trigger, spark token expires, token not discarded
+  ---
+  duration_ms: 0.920795
+  type: 'test'
+  ...
+# Subtest: Grove Matron death triggers after source leaves
+ok 99 - Grove Matron death triggers after source leaves
+  ---
+  duration_ms: 0.99193
+  type: 'test'
+  ...
+# Subtest: activated abilities and permanent counters
+ok 100 - activated abilities and permanent counters
+  ---
+  duration_ms: 0.60829
+  type: 'test'
+  ...
+# Subtest: capture commits only after window, two personal checkpoints and contested income
+ok 101 - capture commits only after window, two personal checkpoints and contested income
+  ---
+  duration_ms: 1.458432
+  type: 'test'
+  ...
+# Subtest: remove last occupier before capture interrupts claim
+ok 102 - remove last occupier before capture interrupts claim
+  ---
+  duration_ms: 2.329051
+  type: 'test'
+  ...
+# Subtest: combat simultaneous, defender retaliates only once
+ok 103 - combat simultaneous, defender retaliates only once
+  ---
+  duration_ms: 1.437719
+  type: 'test'
+  ...
+# Subtest: Guardian intercept remains blocked if removed before damage
+ok 104 - Guardian intercept remains blocked if removed before damage
+  ---
+  duration_ms: 1.967887
+  type: 'test'
+  ...
+# Subtest: off-priority rejected and capital victory
+ok 105 - off-priority rejected and capital victory
+  ---
+  duration_ms: 0.431865
+  type: 'test'
+  ...
+# Subtest: legacy match snapshot is read-only and private
+ok 106 - legacy match snapshot is read-only and private
+  ---
+  duration_ms: 0.259502
+  type: 'test'
+  ...
+# Subtest: HTTP accounts, private room, turn validation and persistence after restart
+ok 107 - HTTP accounts, private room, turn validation and persistence after restart
+  ---
+  duration_ms: 620.701258
+  type: 'test'
+  ...
+1..107
+# tests 107
+# suites 0
+# pass 107
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 790.085563

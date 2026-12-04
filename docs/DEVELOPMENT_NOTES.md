@@ -1,0 +1,2 @@
+# Developer handoff
+See DEVELOPMENT.md, GAME_RULES.md, COMMANDERS.md, FORMATS.md, CARD_CREATION.md, EFFECT_REGISTRY.md, GAME_STATE.md, TESTING.md, DEPLOYMENT.md and CHANGELOG.md. Start v0.4 only after reviewing this corrective ZIP and the remaining limitations, not from v0.2. Keep prior card IDs and saved data intact. v0.4 structure/territory/Dominion features are deferred. Version package, lock and card registry together. Treat balance as provisional and expand tests before releasing.

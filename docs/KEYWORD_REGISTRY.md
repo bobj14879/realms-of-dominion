@@ -1,0 +1,2 @@
+# Keyword registry
+Haste: move and attack on summon turn; eligible exhaust abilities. Guardian: ready local creature interceptor, capital blockers need no keyword. Vigilance: does not exhaust when declaring attack. Growth is represented by permanent +1/+1 counters on relevant effects. No Flying, Trample, First Strike, Reach or advanced afflictions. Unsupported card types are not in legal decks. See cards.js for actual effect IDs.

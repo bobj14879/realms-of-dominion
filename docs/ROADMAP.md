@@ -1,0 +1,2 @@
+# Roadmap reference
+The three original roadmap specifications remain authoritative for v0.1–v0.3. This corrective release v0.3.1 reconciles the accumulated engine and catalog before v0.4 Kingdoms and Conquest. See `ROADMAP_RECONCILIATION.md` and the full original audit. Remaining planned updates are not redefined here. Preserve v0.5 online functionality already implemented at the user's request. Do not proceed to new mechanics until outstanding art and manual validation are reviewed.
