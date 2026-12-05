@@ -21,8 +21,17 @@ test('art folders contain fewer than 100 direct files and no flat image files',(
   assert.ok(readdirSync(root,{withFileTypes:true}).every(x=>x.isDirectory()));walk(root);
 });
 test('asset-only app version bump retains v0.10.0 match compatibility',()=>{
-  assert.equal(VERSION,'0.10.1');assert.equal(RULESET_VERSION,'0.10.0');
+  assert.equal(VERSION,'0.10.2');assert.equal(RULESET_VERSION,'0.10.0');
   const g=createGame({id:'a',name:'A',deck:starter('R')},{id:'b',name:'B',deck:starter('G')},42,false);
   assert.equal(g.rulesetVersion,'0.10.0');assert.equal(view(g,'a').legacy,undefined);
   assert.doesNotThrow(()=>act(g,'a',{type:'concede'}));
+});
+
+import {readFileSync} from 'node:fs';
+test('UI-only releases contain their own real fallback files and referenced backgrounds',()=>{
+ const manifest=JSON.parse(readFileSync(new URL('../docs/UI_ART_FALLBACKS.json',import.meta.url),'utf8'));
+ for(const path of Object.values(manifest.assets)){assert.ok(existsSync(new URL('../public'+path,import.meta.url)),path);assert.ok(path.startsWith('/art/sets/v0.5.0/')||path.startsWith('/art/sets/v0.10.0/'));}
+ for(const key of ['library_hub','commander_archive','deck_workshop','rules_codex','practice_table','library_empty','online_hub','account_entry'])assert.ok(manifest.assets[key],key);
+ const css=readFileSync(new URL('../public/style.css',import.meta.url),'utf8');
+ for(const key of ['library_hub','commander_archive','deck_workshop','rules_codex','practice_table','library_empty','online_hub','account_entry','selected'])assert.ok(css.includes(manifest.assets[key]),key);
 });

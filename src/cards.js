@@ -2,7 +2,7 @@ import {expansionCatalog,PAIRS,pairNames,BASIC} from './alliance-catalog.js';
 import {ART,TERRITORY_ART} from './art-map.js';
 import {placeholderArt} from './art-layout.js';
 // Stable card IDs are the save-file contract. Never recycle IDs after release.
-export const VERSION='0.10.1';
+export const VERSION='0.10.2';
 // Artwork-only patch: existing game snapshots remain compatible.
 export const RULESET_VERSION='0.10.0';
 export const COLORS={R:{name:'Red',identity:'Aggression, haste, direct damage',hex:'#d76a4c'},G:{name:'Green',identity:'Growth, resilience, territorial control',hex:'#70b887'},W:{name:'White',hex:'#e7d6a4',identity:'Order and protection'},U:{name:'Blue',hex:'#63a4eb',identity:'Knowledge and control'},B:{name:'Black',hex:'#a0a0aa',identity:'Sacrifice and attrition'},P:{name:'Purple',hex:'#ba8be7',identity:'Arcane manipulation'},O:{name:'Orange',hex:'#e5a24e',identity:'Industry and invention'},T:{name:'Teal',hex:'#42b8ac',identity:'Adaptation and tides'},M:{name:'Multicolor',hex:'#cfae6c',identity:'Alliance'},N:{name:'Neutral',identity:'Shared tools',hex:'#b9a78b'}};

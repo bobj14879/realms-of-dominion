@@ -1,4 +1,4 @@
-# Realms of Dominion — Alpha v0.10.1
+# Realms of Dominion — Alpha v0.10.2
 ## The Grand Library · artwork folder reorganization
 Continues v0.10.0 without changing game rules. Includes 430 collectible definitions, 42 commanders, 13 tokens, 4 alternate faces, 80 preset decks (44 Grand Commander, 36 Skirmish), eight colors, 14 alliances and two maps. See `docs/RELEASE_AUDIT_v0.10.0.md` for coverage and limitations. This is a testable alpha, not a completed compliance certification.
 
@@ -6,7 +6,7 @@ Continues v0.10.0 without changing game rules. Includes 430 collectible definiti
 1. Back up your repository and database. Extract the ZIP at the root of `bobj14879/realms-of-dominion`, replacing corresponding source files. See `docs/ARTWORK_LAYOUT.md` for the safe replacement procedure, especially if you previously imported original art. Remove obsolete flat placeholder files; uploading replacements alone does not delete old GitHub paths.
 2. Commit all updated files to `main`. Render runs `npm ci && npm test` then `npm start` automatically when auto-deploy is enabled.
 3. Keep existing environment variables: `NODE_VERSION=22.16.0`, `SUPABASE_URL`, `SUPABASE_SECRET_KEY` (or `SUPABASE_SERVICE_ROLE_KEY`), `INVITE_CODE`. **Do not reset `rod_state`, recreate accounts, or replace your database.** No new SQL migration is required for the current JSON state adapter.
-4. Check `/health` for `version: "0.10.1"` and `storage: "supabase"` on the hosted site. Sign in and add new presets in Deck Forge. Choose Grand Commander (100) or Skirmish (30), select either map, then create/join a lobby. Both players ready; host starts. Local guest play remains available. Existing v0.10.0 matches and local save keys remain compatible: the gameplay ruleset is still 0.10.0. Earlier incompatible rulesets retain their existing archive behavior.
+4. Check `/health` for `version: "0.10.2"` and `storage: "supabase"` on the hosted site. Sign in and add new presets in Deck Forge. Choose Grand Commander (100) or Skirmish (30), select either map, then create/join a lobby. Both players ready; host starts. Local guest play remains available. Existing v0.10.0 matches and local save keys remain compatible: the gameplay ruleset is still 0.10.0. Earlier incompatible rulesets retain their existing archive behavior.
 5. If necessary, revert the GitHub commit to roll back code. Export a DB backup before upgrading: v0.10 match snapshots are not compatible with old engines. Old snapshots remain in storage. Do not roll back by deleting database rows.
 
 ### Artwork — incomplete; original ZIPs required
@@ -35,3 +35,6 @@ Open Grand Library from the hub for the searchable catalog, commander archive, d
 
 ### Verification
 `npm ci && npm test` on Node 22.16.0 passes 319 tests: all 316 v0.10.0 tests and three artwork layout / compatibility tests. Synthetic artwork import and legacy migration were also checked separately. The HTTP integration test additionally checks frozen share snapshots, cross-account denial, restart persistence and revocation. HTTP integration tests verify the new app version and asset serving. The separate art gate fails because no original art was accessible. Browser navigation was blocked by the environment; complete browser matches, live Render/Supabase and balance remain unverified. Read the release audit before deploying.
+
+### v0.10.2 UI artwork
+Both v0.5.0 and v0.10.0 now ship actual SVG interface fallback assets in their own release folders. The original art compendium is not bundled. See `docs/UI_ART_FALLBACKS.json` and `docs/ARTWORK_LAYOUT.md`.

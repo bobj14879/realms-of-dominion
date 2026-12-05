@@ -1,8 +1,8 @@
-# Artwork layout — v0.10.1
+# Artwork layout — v0.10.2
 
 ## Folder structure
 
-All collectible and generated-token IDs are assigned to the version in which they were introduced. `src/art-layout.js` is the stable path registry; never reshuffle existing IDs when introducing a new set. Transformation faces remain in their originating set. Each numbered part holds at most 40 IDs, with separate `placeholders/` and `originals/` directories. The usual maximum is 80 images per part including both variants. Unmatched images such as UI assets, icons and deck covers are preserved in `extras/part-NN/` folders, each with at most 80 direct files, with provenance in `docs/art-extras-manifest.json`. Territory images have their own set-specific folders. Sets with no card additions (v0.5 and v0.10) need no placeholder folders; extras are created as needed during imports.
+All collectible and generated-token IDs are assigned to the version in which they were introduced. `src/art-layout.js` is the stable path registry; never reshuffle existing IDs when introducing a new set. Transformation faces remain in their originating set. Each numbered part holds at most 40 IDs, with separate `placeholders/` and `originals/` directories. The usual maximum is 80 images per part including both variants. Unmatched images such as UI assets, icons and deck covers are preserved in `extras/part-NN/` folders, each with at most 80 direct files, with provenance in `docs/art-extras-manifest.json`. Territory images have their own set-specific folders. Sets with no card additions now have dedicated UI fallback artwork in semantic backgrounds, banners, icons, indicators and panels folders. Imported originals still require the original packs.
 
 ```
 public/art/sets/
@@ -11,6 +11,9 @@ public/art/sets/
   v0.3.0/part-01/placeholders/...
   v0.3.0/part-02/placeholders/...
   v0.8.0/part-01/placeholders/TE006-B.svg
+  v0.10.0/backgrounds/library_hub.svg
+  v0.10.0/indicators/selected.svg
+  v0.5.0/backgrounds/online_hub.svg
   v0.10.0/extras/part-01/...  # when imported
 ```
 
@@ -50,4 +53,7 @@ Use the actual archive filename/path. `--strict` requires all 456 known illustra
 
 ## Verification and compatibility
 
-The patch changes application/package version to 0.10.1 but intentionally leaves `RULESET_VERSION` at 0.10.0. Existing game snapshots, decks, accounts, and Supabase storage are unchanged. Tile art is now read from the current map catalog when building a view. New paths are verified by automated tests, and old flat placeholder URLs redirect to their replacements. Original artwork is not bundled because the baseline ZIP included symbolic placeholders only; a synthetic import with 170 unmatched images and a legacy mapping was tested twice, reaching a maximum of 80 direct files in an extras folder. No live Render deployment or browser visual playtest was performed.
+The patch changes application/package version to 0.10.2 but intentionally leaves `RULESET_VERSION` at 0.10.0. Existing game snapshots, decks, accounts, and Supabase storage are unchanged. Tile art is now read from the current map catalog when building a view. New paths are verified by automated tests, and old flat placeholder URLs redirect to their replacements. Original artwork is not bundled because the baseline ZIP included symbolic placeholders only; a synthetic import with 170 unmatched images and a legacy mapping was tested twice, reaching a maximum of 80 direct files in an extras folder. No live Render deployment or browser visual playtest was performed.
+
+## Interface fallback assets
+The v0.5 and v0.10 set folders contain new symbolic SVG fallback artwork. `UI_ART_FALLBACKS.json` lists every asset. CSS uses the library, archive, workshop, codex, practice, account and hub backgrounds, tab icons and selected-card indicator. Other icons are available for future UI wiring; they do not imply an action is legal. No original painted environments or full indicator pack were recovered.

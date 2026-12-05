@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.10.2 — Interface set folders
+
+- Add v0.5 and v0.10 vector UI fallback assets, wire backgrounds and library tab icons, retain original card artwork paths and v0.10.0 ruleset.
+- Original art archive still unavailable.
+
 ## v0.10.1 — Artwork organization
 - Move all 447 fallback images to release-set folders, with at most 40 IDs per part. Imported illustrations use separate originals subfolders; extras are sharded at 80 files.
 - Route card and alternate-face art through stable `src/art-layout.js`. Old flat SVG URLs redirect to the moved placeholders.

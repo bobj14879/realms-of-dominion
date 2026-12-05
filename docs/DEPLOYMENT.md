@@ -8,5 +8,5 @@ Existing Render service: keep `main`, Node 22.16.0, build `npm ci && npm test`, 
 ## v0.7.0 cumulative supplement
 See `RELEASE_AUDIT_v0.7.0.md`, `COLOR_IDENTITIES.md`, `ONLINE_PROTOCOL.md`, `expansion-catalog.json`, `src/cards.js`, `src/game.js`, `tests/expansion.test.js` and the current README. This supplement supersedes earlier release counts and deployment version; older sections describe historical baseline. Both formats and both maps are supported; ruleset 0.7.0 archives incompatible earlier matches.
 
-## v0.10.1
-Asset-only patch. Same Render build/start commands, no database migration. `/health` reports 0.10.1 while match ruleset remains 0.10.0. Follow `ARTWORK_LAYOUT.md` to remove obsolete flat files and migrate any existing originals before committing.
+## v0.10.2
+Asset-only patch. Same Render build/start commands, no database migration. `/health` reports 0.10.2 while match ruleset remains 0.10.0. Follow `ARTWORK_LAYOUT.md` to remove obsolete flat files and migrate any existing originals before committing.
