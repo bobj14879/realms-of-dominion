@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('packs',nargs='+',type=Path);p.add_argument('--mapping',type=Path);p.add_argument('--strict',action='store_true',help='Exit nonzero unless all cards, tokens and territories have imported files');args=p.parse_args()
 manual=json.loads(args.mapping.read_text()) if args.mapping else {}
-meta=json.loads(subprocess.check_output(['node','--input-type=module','-e',"import {DEFINITIONS,TERRITORIES} from './src/cards.js';console.log(JSON.stringify({definitions:DEFINITIONS,territories:TERRITORIES}))"],cwd=ROOT))
+meta=json.loads(subprocess.check_output(['node','--input-type=module','-e',"import {DEFINITIONS,TERRITORIES,FRONTIER} from './src/cards.js';console.log(JSON.stringify({definitions:DEFINITIONS,territories:[...new Map([...TERRITORIES,...FRONTIER].map(t=>[t.id,t])).values()]}))"],cwd=ROOT))
 output=ROOT/'public/art/pack';output.mkdir(parents=True,exist_ok=True)
 entries=[]
 for pack in args.packs:
@@ -48,5 +48,5 @@ def present(url):
     return isinstance(url,str) and url.startswith('/art/pack/') and (ROOT/'public'/url.lstrip('/')).is_file()
 card_count=sum(present(art.get(id)) for id in meta['definitions'])
 territory_count=sum(present(territory.get(t['id'])) for t in meta['territories'])
-print(f'Mapped {card_count}/{len(meta["definitions"])} card/token illustrations and {territory_count}/5 canonical territories. Copied {len(entries)} image entries. Review docs/art-import-report.json; missing/ambiguous entries use placeholders.')
-if args.strict and (card_count!=len(meta['definitions']) or territory_count!=5):raise SystemExit('Incomplete art mapping: use --mapping for unresolved IDs.')
+print(f'Mapped {card_count}/{len(meta["definitions"])} card/token illustrations and {territory_count}/{len(meta["territories"])} canonical territories. Copied {len(entries)} image entries. Review docs/art-import-report.json; missing/ambiguous entries use placeholders.')
+if args.strict and (card_count!=len(meta['definitions']) or territory_count!=len(meta["territories"])):raise SystemExit('Incomplete art mapping: use --mapping for unresolved IDs.')

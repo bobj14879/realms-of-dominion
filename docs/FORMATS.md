@@ -1,2 +1,5 @@
 # Deck formats
 Grand Commander (grand): 99 main cards + designated commander. Skirmish (skirmish): 29 + commander. Basic resources repeat; other cards singleton; commander identities permit own color and neutral. Tokens and other commanders prohibited. Legacy decks with no format are Skirmish. The exact ten Grand recipes are in `src/cards.js` (`recipes`/`grandPreset`), each 38 basics, 46 same-color support and 15 neutral. Four Skirmish starter/variant recipes restored to their original ten-basic design. New accounts start with two Grand presets and two corrected starters. Existing users add Grand presets in Deck forge. Both match participants must choose the same format. Recommended Grand basic count 36–40; recommendation is nonblocking.
+
+## v0.7.0 cumulative supplement
+See `RELEASE_AUDIT_v0.7.0.md`, `COLOR_IDENTITIES.md`, `ONLINE_PROTOCOL.md`, `expansion-catalog.json`, `src/cards.js`, `src/game.js`, `tests/expansion.test.js` and the current README. This supplement supersedes earlier release counts and deployment version; older sections describe historical baseline. Both formats and both maps are supported; ruleset 0.7.0 archives incompatible earlier matches.
