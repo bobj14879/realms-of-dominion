@@ -1,21 +1,37 @@
-# Realms of Dominion — Alpha v0.3.1
-## Foundations Reforged
-Corrective release based on the audited v0.3.0 source and original v0.1–v0.3 specifications. 150 collectible cards, ten commanders, four tokens, five canonical territories, ten Grand Commander presets and four corrected Skirmish templates. Existing accounts and private rooms remain supported; guests can play locally without accounts.
+# Realms of Dominion — Alpha v0.10.1
+## The Grand Library · artwork folder reorganization
+Continues v0.10.0 without changing game rules. Includes 430 collectible definitions, 42 commanders, 13 tokens, 4 alternate faces, 80 preset decks (44 Grand Commander, 36 Skirmish), eight colors, 14 alliances and two maps. See `docs/RELEASE_AUDIT_v0.10.0.md` for coverage and limitations. This is a testable alpha, not a completed compliance certification.
 
-### Updating the existing repository
-1. Back up or branch your existing repository and export a database backup if possible. Extract this ZIP into the root of `bobj14879/realms-of-dominion`, replacing source files. **If you imported artwork previously, retain the original `public/art/pack/` files and your card `ART` mappings; re-map territory images by canonical ID.** Do not delete Supabase data or commit `.env` or credentials.
-2. Commit to `main` (`Alpha v0.3.1 - Foundations Reforged`). Existing Render auto-deploy runs `npm ci && npm test`, then `npm start`.
-3. Keep `NODE_VERSION=22.16.0`, `SUPABASE_URL`, `SUPABASE_SECRET_KEY` and `INVITE_CODE`. Check `/health` for `version: "0.3.1"`, `storage: "supabase"`. No SQL schema reset or new migration is required.
-4. Sign in with the existing account. Existing custom decks and IDs remain untouched; their cards use corrected definitions. In Deck Forge, add the corrected starters or reaction variants if desired. Prior-rules matches are archived, not converted. Browser-local old snapshots remain at their original keys (`rod-local-v03-<user-id>`, etc.). New matches use `rod-local-v031-<user-id>`.
+### Update your existing GitHub repository
+1. Back up your repository and database. Extract the ZIP at the root of `bobj14879/realms-of-dominion`, replacing corresponding source files. See `docs/ARTWORK_LAYOUT.md` for the safe replacement procedure, especially if you previously imported original art. Remove obsolete flat placeholder files; uploading replacements alone does not delete old GitHub paths.
+2. Commit all updated files to `main`. Render runs `npm ci && npm test` then `npm start` automatically when auto-deploy is enabled.
+3. Keep existing environment variables: `NODE_VERSION=22.16.0`, `SUPABASE_URL`, `SUPABASE_SECRET_KEY` (or `SUPABASE_SERVICE_ROLE_KEY`), `INVITE_CODE`. **Do not reset `rod_state`, recreate accounts, or replace your database.** No new SQL migration is required for the current JSON state adapter.
+4. Check `/health` for `version: "0.10.1"` and `storage: "supabase"` on the hosted site. Sign in and add new presets in Deck Forge. Choose Grand Commander (100) or Skirmish (30), select either map, then create/join a lobby. Both players ready; host starts. Local guest play remains available. Existing v0.10.0 matches and local save keys remain compatible: the gameplay ruleset is still 0.10.0. Earlier incompatible rulesets retain their existing archive behavior.
+5. If necessary, revert the GitHub commit to roll back code. Export a DB backup before upgrading: v0.10 match snapshots are not compatible with old engines. Old snapshots remain in storage. Do not roll back by deleting database rows.
 
-### Artwork is NOT fully integrated
-Original art archives were listed in the project but raw-byte materialization failed. This ZIP deliberately retains placeholder SVGs. Do not mistake them for final illustrations. If you have downloaded the consolidated art archive, run from the repository root (Python 3 and Node 22 required):
+### Artwork — incomplete; original ZIPs required
+The original art archives could not be materialized from the project library. The distributed ZIP uses existing symbolic placeholders plus new explicitly labelled placeholder SVGs. It does not contain the actual painted illustrations. Run the importer with the cumulative v0.10 compendium (or supply individual original packs):
 
 ```sh
-python tools/import-art.py Realms_of_Dominion_Alpha_v0.5.1_Roadmap_Art_Compendium.zip --strict
+python tools/import-art.py path/to/Realms_of_Dominion_Alpha_v0.10.0_Art_Compendium.zip --strict
 npm run test:art
 ```
-Or pass the v0.1, v0.2 and v0.3 art ZIPs in one command. `--mapping mapping.json` disambiguates exact archive member names by card ID or `territory:emberhold`, `territory:wildwood`, `territory:ironridge_mine`, `territory:ancient_crossroads`, `territory:rootspire`. The importer retains prior card mappings, copies original image bytes into `public/art/pack/`, and reports matches/missing/ambiguity in `docs/art-import-report.json`. Review images and commit mapping and image files. Commander portraits use card art. Deck covers and other UI art still need visual mapping. The strict artwork check intentionally fails in this package; the normal Render test command does not include it, so coding fixes can deploy separately.
 
-### Local test
-Node 22.16.0: `npm ci && npm test`, `npm start`, open http://localhost:3000. Choose Play locally without an account or sign in in separate browser profiles. The local server database `data/state.json` is ignored by Git. See `docs/DEVELOPMENT.md`, `docs/ROADMAP_RECONCILIATION.md` and `docs/TESTING.md` for limitations and verification.
+Use actual downloaded filenames. The importer matches stable IDs, stores images in versioned `public/art/sets/` parts, and writes `src/art-map.js` and `docs/art-import-report.json`. Manual mapping JSON can resolve ambiguity. It checks 443 card/token mappings, four alternate faces and nine unique territory names. Deck covers, symbols, UI frames and other visual integration remain outstanding. `npm run test:art` intentionally fails until mapped art exists; it is not part of the coding build gate.
+
+### Run locally
+Node 22+ and optional Python 3 (art importer only). Copy `.env.example` to `.env` or leave it absent for local file storage; never commit secrets.
+
+```sh
+npm ci
+npm test
+npm start
+```
+
+Open `http://localhost:3000`. Select Guest for local matches or create a username/password account. Local server state defaults to `data/state.json`. On Render configure Supabase (existing `supabase.sql` creates the original storage table without replacing existing rows). Passwords are salted and hashed with scrypt; sessions are server-owned. Existing HTTP polling is retained instead of a breaking Socket.IO / Supabase Auth migration.
+
+### New library tools
+Open Grand Library from the hub for the searchable catalog, commander archive, deck analytics, suggestions, comparison, hand simulation and rules codex. Use Deck Forge for custom decks, draft storage, JSON/text import/export and unlisted snapshot sharing. Practice starts a local match without recording account results. Shared links are bearer links: anyone with a link may see the sanitized snapshot until revoked.
+
+### Verification
+`npm ci && npm test` on Node 22.16.0 passes 319 tests: all 316 v0.10.0 tests and three artwork layout / compatibility tests. Synthetic artwork import and legacy migration were also checked separately. The HTTP integration test additionally checks frozen share snapshots, cross-account denial, restart persistence and revocation. HTTP integration tests verify the new app version and asset serving. The separate art gate fails because no original art was accessible. Browser navigation was blocked by the environment; complete browser matches, live Render/Supabase and balance remain unverified. Read the release audit before deploying.

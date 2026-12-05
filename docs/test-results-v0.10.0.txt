@@ -1,0 +1,1910 @@
+
+> realms-of-dominion@0.10.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: all expansion IDs and exact preset formats, color identity and singleton dual resources
+ok 1 - all expansion IDs and exact preset formats, color identity and singleton dual resources
+  ---
+  duration_ms: 8.853978
+  type: 'test'
+  ...
+# Subtest: payment solver handles gold, hybrid, strict reservation and generic tax
+ok 2 - payment solver handles gold, hybrid, strict reservation and generic tax
+  ---
+  duration_ms: 1.057418
+  type: 'test'
+  ...
+# Subtest: mixed-color production choice, strict cost rejection atomic, hybrid cast and dual resource readiness
+ok 3 - mixed-color production choice, strict cost rejection atomic, hybrid cast and dual resource readiness
+  ---
+  duration_ms: 11.60041
+  type: 'test'
+  ...
+# Subtest: equipment attaches, changes effective stats, transfers and detaches at death
+ok 4 - equipment attaches, changes effective stats, transfers and detaches at death
+  ---
+  duration_ms: 4.281978
+  type: 'test'
+  ...
+# Subtest: supply network uses owned connected paths, hostile occupation cuts links
+ok 5 - supply network uses owned connected paths, hostile occupation cuts links
+  ---
+  duration_ms: 0.656132
+  type: 'test'
+  ...
+# Subtest: transform preserves identity, counters, damage and quota; formation changes with allies
+ok 6 - transform preserves identity, counters, damage and quota; formation changes with allies
+  ---
+  duration_ms: 1.204763
+  type: 'test'
+  ...
+# Subtest: mobile structure relocation uses linked adjacent territory and preserves durability
+ok 7 - mobile structure relocation uses linked adjacent territory and preserves durability
+  ---
+  duration_ms: 3.541351
+  type: 'test'
+  ...
+# Subtest: new token creation and movement-trigger synergy
+ok 8 - new token creation and movement-trigger synergy
+  ---
+  duration_ms: 1.87081
+  type: 'test'
+  ...
+# Subtest: library combined filters, alternate-face search and stable legal recommendations
+ok 9 - library combined filters, alternate-face search and stable legal recommendations
+  ---
+  duration_ms: 12.538006
+  type: 'test'
+  ...
+# Subtest: portable JSON/text round trip, unknown IDs visible, invalid quantities rejected
+ok 10 - portable JSON/text round trip, unknown IDs visible, invalid quantities rejected
+  ---
+  duration_ms: 2.411675
+  type: 'test'
+  ...
+# Subtest: analytics counts dual once, hybrid separately, comparison and opening without replacement
+ok 11 - analytics counts dual once, hybrid separately, comparison and opening without replacement
+  ---
+  duration_ms: 4.114096
+  type: 'test'
+  ...
+# Subtest: seeded consistency simulation reproducible, histogram and theory
+ok 12 - seeded consistency simulation reproducible, histogram and theory
+  ---
+  duration_ms: 80.080039
+  type: 'test'
+  ...
+# Subtest: all 443 card and token art paths resolve locally
+ok 13 - all 443 card and token art paths resolve locally
+  ---
+  duration_ms: 64.475878
+  type: 'test'
+  ...
+# Subtest: 430 unique cards, exact original 10 commander presets and format validation
+ok 14 - 430 unique cards, exact original 10 commander presets and format validation
+  ---
+  duration_ms: 4.634131
+  type: 'test'
+  ...
+# Subtest: mulligan private decisions, free redraw and bottom card, saved pending choice
+ok 15 - mulligan private decisions, free redraw and bottom card, saved pending choice
+  ---
+  duration_ms: 3.980297
+  type: 'test'
+  ...
+# Subtest: commander tax, atomic insufficient payment, return and recast
+ok 16 - commander tax, atomic insufficient payment, return and recast
+  ---
+  duration_ms: 5.373858
+  type: 'test'
+  ...
+# Subtest: reserve reduction never reduces below colored cost; decline is not repeated
+ok 17 - reserve reduction never reduces below colored cost; decline is not repeated
+  ---
+  duration_ms: 2.195801
+  type: 'test'
+  ...
+# Subtest: 21 commander combat damage defeats with positive health; attack ability not counted
+ok 18 - 21 commander combat damage defeats with positive health; attack ability not counted
+  ---
+  duration_ms: 2.281806
+  type: 'test'
+  ...
+# Subtest: legend choice retains selected unit, opponent copy does not count
+ok 19 - legend choice retains selected unit, opponent copy does not count
+  ---
+  duration_ms: 1.538998
+  type: 'test'
+  ...
+# Subtest: Elaria generates exactly one bonus token per turn
+ok 20 - Elaria generates exactly one bonus token per turn
+  ---
+  duration_ms: 2.202474
+  type: 'test'
+  ...
+# Subtest: Sylva responds to counters once per turn; rapid bloom and shield work
+ok 21 - Sylva responds to counters once per turn; rapid bloom and shield work
+  ---
+  duration_ms: 1.633283
+  type: 'test'
+  ...
+# Subtest: Last Spark additional cost and Varek trigger
+ok 22 - Last Spark additional cost and Varek trigger
+  ---
+  duration_ms: 4.02178
+  type: 'test'
+  ...
+# Subtest: draw then discard is an owner-only persisted choice
+ok 23 - draw then discard is an owner-only persisted choice
+  ---
+  duration_ms: 2.44478
+  type: 'test'
+  ...
+# Subtest: resource artifact and Bounty of the Land deploy exhausted basics
+ok 24 - resource artifact and Bounty of the Land deploy exhausted basics
+  ---
+  duration_ms: 3.862454
+  type: 'test'
+  ...
+# Subtest: v0.3 R031 Ashfield Recruit: cast, cost rejection, resolve
+ok 25 - v0.3 R031 Ashfield Recruit: cast, cost rejection, resolve
+  ---
+  duration_ms: 2.832574
+  type: 'test'
+  ...
+# Subtest: v0.3 R032 Coalblade Duelist: cast, cost rejection, resolve
+ok 26 - v0.3 R032 Coalblade Duelist: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.679348
+  type: 'test'
+  ...
+# Subtest: v0.3 R033 Cinder Courier: cast, cost rejection, resolve
+ok 27 - v0.3 R033 Cinder Courier: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.909569
+  type: 'test'
+  ...
+# Subtest: v0.3 R034 Flamefront Veteran: cast, cost rejection, resolve
+ok 28 - v0.3 R034 Flamefront Veteran: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.72889
+  type: 'test'
+  ...
+# Subtest: v0.3 R035 Ember Sapper: cast, cost rejection, resolve
+ok 29 - v0.3 R035 Ember Sapper: cast, cost rejection, resolve
+  ---
+  duration_ms: 1.438526
+  type: 'test'
+  ...
+# Subtest: v0.3 R036 Ash Legion Drummer: cast, cost rejection, resolve
+ok 30 - v0.3 R036 Ash Legion Drummer: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.668305
+  type: 'test'
+  ...
+# Subtest: v0.3 R037 Charhound Packmaster: cast, cost rejection, resolve
+ok 31 - v0.3 R037 Charhound Packmaster: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.836022
+  type: 'test'
+  ...
+# Subtest: v0.3 R038 Molten Scavenger: cast, cost rejection, resolve
+ok 32 - v0.3 R038 Molten Scavenger: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.48446
+  type: 'test'
+  ...
+# Subtest: v0.3 R039 Borderfire Scout: cast, cost rejection, resolve
+ok 33 - v0.3 R039 Borderfire Scout: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.809901
+  type: 'test'
+  ...
+# Subtest: v0.3 R040 Pyreblade Champion: cast, cost rejection, resolve
+ok 34 - v0.3 R040 Pyreblade Champion: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.462416
+  type: 'test'
+  ...
+# Subtest: v0.3 R041 Furnace Behemoth: cast, cost rejection, resolve
+ok 35 - v0.3 R041 Furnace Behemoth: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.526577
+  type: 'test'
+  ...
+# Subtest: v0.3 R042 Ashen Bulwark: cast, cost rejection, resolve
+ok 36 - v0.3 R042 Ashen Bulwark: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.398464
+  type: 'test'
+  ...
+# Subtest: v0.3 R043 Flare Adept: cast, cost rejection, resolve
+ok 37 - v0.3 R043 Flare Adept: cast, cost rejection, resolve
+  ---
+  duration_ms: 1.032502
+  type: 'test'
+  ...
+# Subtest: v0.3 R044 Crimson Trailblazer: cast, cost rejection, resolve
+ok 38 - v0.3 R044 Crimson Trailblazer: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.831346
+  type: 'test'
+  ...
+# Subtest: v0.3 R045 Emberfall Giant: cast, cost rejection, resolve
+ok 39 - v0.3 R045 Emberfall Giant: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.950429
+  type: 'test'
+  ...
+# Subtest: v0.3 R046 Ignite: cast, cost rejection, resolve
+ok 40 - v0.3 R046 Ignite: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.529369
+  type: 'test'
+  ...
+# Subtest: v0.3 R047 Desperate Flare: cast, cost rejection, resolve
+ok 41 - v0.3 R047 Desperate Flare: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.42477
+  type: 'test'
+  ...
+# Subtest: v0.3 R048 Searing Interruption: cast, cost rejection, resolve
+ok 42 - v0.3 R048 Searing Interruption: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.593716
+  type: 'test'
+  ...
+# Subtest: v0.3 R049 Ashen Rally: cast, cost rejection, resolve
+ok 43 - v0.3 R049 Ashen Rally: cast, cost rejection, resolve
+  ---
+  duration_ms: 1.066927
+  type: 'test'
+  ...
+# Subtest: v0.3 R050 Scorching Volley: cast, cost rejection, resolve
+ok 44 - v0.3 R050 Scorching Volley: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.923904
+  type: 'test'
+  ...
+# Subtest: v0.3 R051 Last Spark: cast, cost rejection, resolve
+ok 45 - v0.3 R051 Last Spark: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.605687
+  type: 'test'
+  ...
+# Subtest: v0.3 R052 Fires of Resolve: cast, cost rejection, resolve
+ok 46 - v0.3 R052 Fires of Resolve: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.446457
+  type: 'test'
+  ...
+# Subtest: v0.3 R053 Crimson Bargain: cast, cost rejection, resolve
+ok 47 - v0.3 R053 Crimson Bargain: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.551653
+  type: 'test'
+  ...
+# Subtest: v0.3 R054 Blazing Advance: cast, cost rejection, resolve
+ok 48 - v0.3 R054 Blazing Advance: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.579209
+  type: 'test'
+  ...
+# Subtest: v0.3 R055 Ember Ambush: cast, cost rejection, resolve
+ok 49 - v0.3 R055 Ember Ambush: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.658699
+  type: 'test'
+  ...
+# Subtest: v0.3 R056 Warfront Anthem: cast, cost rejection, resolve
+ok 50 - v0.3 R056 Warfront Anthem: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.82586
+  type: 'test'
+  ...
+# Subtest: v0.3 R057 Pyre Covenant: cast, cost rejection, resolve
+ok 51 - v0.3 R057 Pyre Covenant: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.535452
+  type: 'test'
+  ...
+# Subtest: v0.3 R058 Marshal’s Standard: cast, cost rejection, resolve
+ok 52 - v0.3 R058 Marshal’s Standard: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.594631
+  type: 'test'
+  ...
+# Subtest: v0.3 R059 Cinder Reservoir: cast, cost rejection, resolve
+ok 53 - v0.3 R059 Cinder Reservoir: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.75364
+  type: 'test'
+  ...
+# Subtest: v0.3 R060 Flamebound Sigil: cast, cost rejection, resolve
+ok 54 - v0.3 R060 Flamebound Sigil: cast, cost rejection, resolve
+  ---
+  duration_ms: 1.209515
+  type: 'test'
+  ...
+# Subtest: v0.3 R061 Varek, Ash Legion Marshal: cast, cost rejection, resolve
+ok 55 - v0.3 R061 Varek, Ash Legion Marshal: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.883277
+  type: 'test'
+  ...
+# Subtest: v0.3 R062 Seryn, the Living Flame: cast, cost rejection, resolve
+ok 56 - v0.3 R062 Seryn, the Living Flame: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.777506
+  type: 'test'
+  ...
+# Subtest: v0.3 R063 Drom, Breaker of Borders: cast, cost rejection, resolve
+ok 57 - v0.3 R063 Drom, Breaker of Borders: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.802688
+  type: 'test'
+  ...
+# Subtest: v0.3 R064 Azhara, the Crimson Fang: cast, cost rejection, resolve
+ok 58 - v0.3 R064 Azhara, the Crimson Fang: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.611606
+  type: 'test'
+  ...
+# Subtest: v0.3 G031 Seedling Tender: cast, cost rejection, resolve
+ok 59 - v0.3 G031 Seedling Tender: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.551227
+  type: 'test'
+  ...
+# Subtest: v0.3 G032 Fernpath Scout: cast, cost rejection, resolve
+ok 60 - v0.3 G032 Fernpath Scout: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.711727
+  type: 'test'
+  ...
+# Subtest: v0.3 G033 Rootwall Defender: cast, cost rejection, resolve
+ok 61 - v0.3 G033 Rootwall Defender: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.482745
+  type: 'test'
+  ...
+# Subtest: v0.3 G034 Mossback Elk: cast, cost rejection, resolve
+ok 62 - v0.3 G034 Mossback Elk: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.498272
+  type: 'test'
+  ...
+# Subtest: v0.3 G035 Sapling Shepherd: cast, cost rejection, resolve
+ok 63 - v0.3 G035 Sapling Shepherd: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.746335
+  type: 'test'
+  ...
+# Subtest: v0.3 G036 Oakheart Forager: cast, cost rejection, resolve
+ok 64 - v0.3 G036 Oakheart Forager: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.571989
+  type: 'test'
+  ...
+# Subtest: v0.3 G037 Thornbark Sentinel: cast, cost rejection, resolve
+ok 65 - v0.3 G037 Thornbark Sentinel: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.444256
+  type: 'test'
+  ...
+# Subtest: v0.3 G038 Wildseed Oracle: cast, cost rejection, resolve
+ok 66 - v0.3 G038 Wildseed Oracle: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.464357
+  type: 'test'
+  ...
+# Subtest: v0.3 G039 Rootweave Shaper: cast, cost rejection, resolve
+ok 67 - v0.3 G039 Rootweave Shaper: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.418773
+  type: 'test'
+  ...
+# Subtest: v0.3 G040 Elder of the Canopy: cast, cost rejection, resolve
+ok 68 - v0.3 G040 Elder of the Canopy: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.353709
+  type: 'test'
+  ...
+# Subtest: v0.3 G041 Verdant Mammoth: cast, cost rejection, resolve
+ok 69 - v0.3 G041 Verdant Mammoth: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.36364
+  type: 'test'
+  ...
+# Subtest: v0.3 G042 Grovebound Stag: cast, cost rejection, resolve
+ok 70 - v0.3 G042 Grovebound Stag: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.325667
+  type: 'test'
+  ...
+# Subtest: v0.3 G043 Brambleguard: cast, cost rejection, resolve
+ok 71 - v0.3 G043 Brambleguard: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.319315
+  type: 'test'
+  ...
+# Subtest: v0.3 G044 Deepwood Giant: cast, cost rejection, resolve
+ok 72 - v0.3 G044 Deepwood Giant: cast, cost rejection, resolve
+  ---
+  duration_ms: 1.305286
+  type: 'test'
+  ...
+# Subtest: v0.3 G045 Bloomhorn Beast: cast, cost rejection, resolve
+ok 73 - v0.3 G045 Bloomhorn Beast: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.849236
+  type: 'test'
+  ...
+# Subtest: v0.3 G046 Rapid Bloom: cast, cost rejection, resolve
+ok 74 - v0.3 G046 Rapid Bloom: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.436085
+  type: 'test'
+  ...
+# Subtest: v0.3 G047 Sheltering Vines: cast, cost rejection, resolve
+ok 75 - v0.3 G047 Sheltering Vines: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.672736
+  type: 'test'
+  ...
+# Subtest: v0.3 G048 Nature’s Respite: cast, cost rejection, resolve
+ok 76 - v0.3 G048 Nature’s Respite: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.634124
+  type: 'test'
+  ...
+# Subtest: v0.3 G049 Seedfall: cast, cost rejection, resolve
+ok 77 - v0.3 G049 Seedfall: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.63867
+  type: 'test'
+  ...
+# Subtest: v0.3 G050 Rooted Ambush: cast, cost rejection, resolve
+ok 78 - v0.3 G050 Rooted Ambush: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.583835
+  type: 'test'
+  ...
+# Subtest: v0.3 G051 Bounty of the Land: cast, cost rejection, resolve
+ok 79 - v0.3 G051 Bounty of the Land: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.647721
+  type: 'test'
+  ...
+# Subtest: v0.3 G052 Primal Growth: cast, cost rejection, resolve
+ok 80 - v0.3 G052 Primal Growth: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.449745
+  type: 'test'
+  ...
+# Subtest: v0.3 G053 Thorn Duel: cast, cost rejection, resolve
+ok 81 - v0.3 G053 Thorn Duel: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.733368
+  type: 'test'
+  ...
+# Subtest: v0.3 G054 Renewing Canopy: cast, cost rejection, resolve
+ok 82 - v0.3 G054 Renewing Canopy: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.638208
+  type: 'test'
+  ...
+# Subtest: v0.3 G055 Wildwood Migration: cast, cost rejection, resolve
+ok 83 - v0.3 G055 Wildwood Migration: cast, cost rejection, resolve
+  ---
+  duration_ms: 1.097212
+  type: 'test'
+  ...
+# Subtest: v0.3 G056 Grove Communion: cast, cost rejection, resolve
+ok 84 - v0.3 G056 Grove Communion: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.710728
+  type: 'test'
+  ...
+# Subtest: v0.3 G057 Blooming Frontier: cast, cost rejection, resolve
+ok 85 - v0.3 G057 Blooming Frontier: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.715782
+  type: 'test'
+  ...
+# Subtest: v0.3 G058 Rootstone Totem: cast, cost rejection, resolve
+ok 86 - v0.3 G058 Rootstone Totem: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.615468
+  type: 'test'
+  ...
+# Subtest: v0.3 G059 Verdant Heartwood: cast, cost rejection, resolve
+ok 87 - v0.3 G059 Verdant Heartwood: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.959495
+  type: 'test'
+  ...
+# Subtest: v0.3 G060 Guardian’s Oath: cast, cost rejection, resolve
+ok 88 - v0.3 G060 Guardian’s Oath: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.816451
+  type: 'test'
+  ...
+# Subtest: v0.3 G061 Elaria, Keeper of Seeds: cast, cost rejection, resolve
+ok 89 - v0.3 G061 Elaria, Keeper of Seeds: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.882009
+  type: 'test'
+  ...
+# Subtest: v0.3 G062 Brannik, the Deeproot: cast, cost rejection, resolve
+ok 90 - v0.3 G062 Brannik, the Deeproot: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.704307
+  type: 'test'
+  ...
+# Subtest: v0.3 G063 Sylva, the Evergrowing: cast, cost rejection, resolve
+ok 91 - v0.3 G063 Sylva, the Evergrowing: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.770091
+  type: 'test'
+  ...
+# Subtest: v0.3 G064 Orun, Shield of the Wild: cast, cost rejection, resolve
+ok 92 - v0.3 G064 Orun, Shield of the Wild: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.774564
+  type: 'test'
+  ...
+# Subtest: v0.3 N011 Frontier Sellsword: cast, cost rejection, resolve
+ok 93 - v0.3 N011 Frontier Sellsword: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.464744
+  type: 'test'
+  ...
+# Subtest: v0.3 N012 Mapkeeper: cast, cost rejection, resolve
+ok 94 - v0.3 N012 Mapkeeper: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.655842
+  type: 'test'
+  ...
+# Subtest: v0.3 N013 Borderland Guard: cast, cost rejection, resolve
+ok 95 - v0.3 N013 Borderland Guard: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.616149
+  type: 'test'
+  ...
+# Subtest: v0.3 N014 Ironframe Golem: cast, cost rejection, resolve
+ok 96 - v0.3 N014 Ironframe Golem: cast, cost rejection, resolve
+  ---
+  duration_ms: 2.258396
+  type: 'test'
+  ...
+# Subtest: v0.3 N015 Supply Caravan: cast, cost rejection, resolve
+ok 97 - v0.3 N015 Supply Caravan: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.758834
+  type: 'test'
+  ...
+# Subtest: v0.3 N016 Field Barricade: cast, cost rejection, resolve
+ok 98 - v0.3 N016 Field Barricade: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.772594
+  type: 'test'
+  ...
+# Subtest: v0.3 N017 Scouting Orders: cast, cost rejection, resolve
+ok 99 - v0.3 N017 Scouting Orders: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.898317
+  type: 'test'
+  ...
+# Subtest: v0.3 N018 Expedition Charter: cast, cost rejection, resolve
+ok 100 - v0.3 N018 Expedition Charter: cast, cost rejection, resolve
+  ---
+  duration_ms: 1.368369
+  type: 'test'
+  ...
+# Subtest: v0.3 N019 Reinforcement Kit: cast, cost rejection, resolve
+ok 101 - v0.3 N019 Reinforcement Kit: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.558442
+  type: 'test'
+  ...
+# Subtest: v0.3 N020 Banner of the Vanguard: cast, cost rejection, resolve
+ok 102 - v0.3 N020 Banner of the Vanguard: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.470699
+  type: 'test'
+  ...
+# Subtest: v0.3 N021 Commander’s Reserve: cast, cost rejection, resolve
+ok 103 - v0.3 N021 Commander’s Reserve: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.374456
+  type: 'test'
+  ...
+# Subtest: v0.3 N022 Safe Passage: cast, cost rejection, resolve
+ok 104 - v0.3 N022 Safe Passage: cast, cost rejection, resolve
+  ---
+  duration_ms: 0.685436
+  type: 'test'
+  ...
+# Subtest: 430 definitions, exact color counts, 42 commanders, 13 tokens and all 80 legal presets
+ok 105 - 430 definitions, exact color counts, 42 commanders, 13 tokens and all 80 legal presets
+  ---
+  duration_ms: 5.489838
+  type: 'test'
+  ...
+# Subtest: all expansion printed costs and stats match recorded roadmap catalog
+ok 106 - all expansion printed costs and stats match recorded roadmap catalog
+  ---
+  duration_ms: 4.302592
+  type: 'test'
+  ...
+# Subtest: Frontier symmetric map and preserved Borderlands
+ok 107 - Frontier symmetric map and preserved Borderlands
+  ---
+  duration_ms: 5.324828
+  type: 'test'
+  ...
+# Subtest: structures: invalid neutral and Nexus placement rejected; slots respected; demolition frees slot
+ok 108 - structures: invalid neutral and Nexus placement rejected; slots respected; demolition frees slot
+  ---
+  duration_ms: 8.864598
+  type: 'test'
+  ...
+# Subtest: structure placement revalidated after hostile occupation; no refund
+ok 109 - structure placement revalidated after hostile occupation; no refund
+  ---
+  duration_ms: 2.159839
+  type: 'test'
+  ...
+# Subtest: capital upgrade costs four, adds slot, cannot repeat
+ok 110 - capital upgrade costs four, adds slot, cannot repeat
+  ---
+  duration_ms: 11.172273
+  type: 'test'
+  ...
+# Subtest: forward deployment once per player, never commander, fallback when barracks lost
+ok 111 - forward deployment once per player, never commander, fallback when barracks lost
+  ---
+  duration_ms: 5.807137
+  type: 'test'
+  ...
+# Subtest: siege deals bonus to structures and no retaliation; structural damage persists
+ok 112 - siege deals bonus to structures and no retaliation; structural damage persists
+  ---
+  duration_ms: 7.18574
+  type: 'test'
+  ...
+# Subtest: structure repair and lethal destruction
+ok 113 - structure repair and lethal destruction
+  ---
+  duration_ms: 7.359307
+  type: 'test'
+  ...
+# Subtest: Frontier Dominion checkpoints and interruption; capture destroys enemy building
+ok 114 - Frontier Dominion checkpoints and interruption; capture destroys enemy building
+  ---
+  duration_ms: 4.508802
+  type: 'test'
+  ...
+# Subtest: printed production and structures capped at two; corruption suppresses natural production
+ok 115 - printed production and structures capped at two; corruption suppresses natural production
+  ---
+  duration_ms: 3.527949
+  type: 'test'
+  ...
+# Subtest: counterspell counters an opposing commander, preserves paid tax and opens owner choice
+ok 116 - counterspell counters an opposing commander, preserves paid tax and opens owner choice
+  ---
+  duration_ms: 2.31353
+  type: 'test'
+  ...
+# Subtest: counter a counter; counter cannot target ability
+ok 117 - counter a counter; counter cannot target ability
+  ---
+  duration_ms: 1.663218
+  type: 'test'
+  ...
+# Subtest: Sanctuary granted in response causes hostile targeted spell to fail; not area damage
+ok 118 - Sanctuary granted in response causes hostile targeted spell to fail; not area damage
+  ---
+  duration_ms: 1.306386
+  type: 'test'
+  ...
+# Subtest: private reorder persists and opponent receives no deck identities
+ok 119 - private reorder persists and opponent receives no deck identities
+  ---
+  duration_ms: 3.45833
+  type: 'test'
+  ...
+# Subtest: bounce resets creature object, token disappears, commander can return
+ok 120 - bounce resets creature object, token disappears, commander can return
+  ---
+  duration_ms: 0.891677
+  type: 'test'
+  ...
+# Subtest: White and Blue tokens spawn through entry triggers
+ok 121 - White and Blue tokens spawn through entry triggers
+  ---
+  duration_ms: 3.463878
+  type: 'test'
+  ...
+# Subtest: Black sacrifice and life costs, drain with prevention, resurrection
+ok 122 - Black sacrifice and life costs, drain with prevention, resurrection
+  ---
+  duration_ms: 2.881315
+  type: 'test'
+  ...
+# Subtest: Gravecast from discard and replacement on death
+ok 123 - Gravecast from discard and replacement on death
+  ---
+  duration_ms: 0.798358
+  type: 'test'
+  ...
+# Subtest: corruption caps at three, capitals rejected, cleanse removes one
+ok 124 - corruption caps at three, capitals rejected, cleanse removes one
+  ---
+  duration_ms: 1.889302
+  type: 'test'
+  ...
+# Subtest: Purple phase preserves counters, hides occupant, returns at next preparation
+ok 125 - Purple phase preserves counters, hides occupant, returns at next preparation
+  ---
+  duration_ms: 4.394582
+  type: 'test'
+  ...
+# Subtest: teleport ignores adjacency but rejects capitals and movement locks
+ok 126 - teleport ignores adjacency but rejects capitals and movement locks
+  ---
+  duration_ms: 1.27013
+  type: 'test'
+  ...
+# Subtest: delayed draws enqueue once at next preparation and survive serialization
+ok 127 - delayed draws enqueue once at next preparation and survive serialization
+  ---
+  duration_ms: 3.76279
+  type: 'test'
+  ...
+# Subtest: temporary exile returns fresh instance at exact scheduled checkpoint
+ok 128 - temporary exile returns fresh instance at exact scheduled checkpoint
+  ---
+  duration_ms: 2.142378
+  type: 'test'
+  ...
+# Subtest: Expansion R065 Emberfront Barracks: cast and resolution
+ok 129 - Expansion R065 Emberfront Barracks: cast and resolution
+  ---
+  duration_ms: 2.035296
+  type: 'test'
+  ...
+# Subtest: Expansion R066 Ashen Watchtower: cast and resolution
+ok 130 - Expansion R066 Ashen Watchtower: cast and resolution
+  ---
+  duration_ms: 1.472014
+  type: 'test'
+  ...
+# Subtest: Expansion R067 Furnace Outpost: cast and resolution
+ok 131 - Expansion R067 Furnace Outpost: cast and resolution
+  ---
+  duration_ms: 0.908516
+  type: 'test'
+  ...
+# Subtest: Expansion R068 Warforge: cast and resolution
+ok 132 - Expansion R068 Warforge: cast and resolution
+  ---
+  duration_ms: 0.791497
+  type: 'test'
+  ...
+# Subtest: Expansion R069 Ember Palisade: cast and resolution
+ok 133 - Expansion R069 Ember Palisade: cast and resolution
+  ---
+  duration_ms: 0.911561
+  type: 'test'
+  ...
+# Subtest: Expansion R070 Cinder Siegehand: cast and resolution
+ok 134 - Expansion R070 Cinder Siegehand: cast and resolution
+  ---
+  duration_ms: 1.336386
+  type: 'test'
+  ...
+# Subtest: Expansion R071 Ashram Breaker: cast and resolution
+ok 135 - Expansion R071 Ashram Breaker: cast and resolution
+  ---
+  duration_ms: 1.427226
+  type: 'test'
+  ...
+# Subtest: Expansion R072 Border Legionnaire: cast and resolution
+ok 136 - Expansion R072 Border Legionnaire: cast and resolution
+  ---
+  duration_ms: 0.999556
+  type: 'test'
+  ...
+# Subtest: Expansion R073 Breach the Gates: cast and resolution
+ok 137 - Expansion R073 Breach the Gates: cast and resolution
+  ---
+  duration_ms: 1.419493
+  type: 'test'
+  ...
+# Subtest: Expansion R074 Scorched Foundations: cast and resolution
+ok 138 - Expansion R074 Scorched Foundations: cast and resolution
+  ---
+  duration_ms: 1.01627
+  type: 'test'
+  ...
+# Subtest: Expansion R075 Siege Orders: cast and resolution
+ok 139 - Expansion R075 Siege Orders: cast and resolution
+  ---
+  duration_ms: 0.930808
+  type: 'test'
+  ...
+# Subtest: Expansion R076 Emergency Reinforcement: cast and resolution
+ok 140 - Expansion R076 Emergency Reinforcement: cast and resolution
+  ---
+  duration_ms: 0.999155
+  type: 'test'
+  ...
+# Subtest: Expansion G065 Rootwatch Barracks: cast and resolution
+ok 141 - Expansion G065 Rootwatch Barracks: cast and resolution
+  ---
+  duration_ms: 0.911147
+  type: 'test'
+  ...
+# Subtest: Expansion G066 Living Rampart: cast and resolution
+ok 142 - Expansion G066 Living Rampart: cast and resolution
+  ---
+  duration_ms: 0.909925
+  type: 'test'
+  ...
+# Subtest: Expansion G067 Verdant Nursery: cast and resolution
+ok 143 - Expansion G067 Verdant Nursery: cast and resolution
+  ---
+  duration_ms: 1.492396
+  type: 'test'
+  ...
+# Subtest: Expansion G068 Rootwell Grove: cast and resolution
+ok 144 - Expansion G068 Rootwell Grove: cast and resolution
+  ---
+  duration_ms: 1.256051
+  type: 'test'
+  ...
+# Subtest: Expansion G069 Sanctuary of Renewal: cast and resolution
+ok 145 - Expansion G069 Sanctuary of Renewal: cast and resolution
+  ---
+  duration_ms: 1.093412
+  type: 'test'
+  ...
+# Subtest: Expansion G070 Stonebark Ram: cast and resolution
+ok 146 - Expansion G070 Stonebark Ram: cast and resolution
+  ---
+  duration_ms: 0.759403
+  type: 'test'
+  ...
+# Subtest: Expansion G071 Grove Mason: cast and resolution
+ok 147 - Expansion G071 Grove Mason: cast and resolution
+  ---
+  duration_ms: 0.734306
+  type: 'test'
+  ...
+# Subtest: Expansion G072 Frontier Treant: cast and resolution
+ok 148 - Expansion G072 Frontier Treant: cast and resolution
+  ---
+  duration_ms: 1.068802
+  type: 'test'
+  ...
+# Subtest: Expansion G073 Rebuild the Walls: cast and resolution
+ok 149 - Expansion G073 Rebuild the Walls: cast and resolution
+  ---
+  duration_ms: 0.73922
+  type: 'test'
+  ...
+# Subtest: Expansion G074 Roots of Resistance: cast and resolution
+ok 150 - Expansion G074 Roots of Resistance: cast and resolution
+  ---
+  duration_ms: 0.932101
+  type: 'test'
+  ...
+# Subtest: Expansion G075 Uproot Foundations: cast and resolution
+ok 151 - Expansion G075 Uproot Foundations: cast and resolution
+  ---
+  duration_ms: 0.895964
+  type: 'test'
+  ...
+# Subtest: Expansion G076 Settlement Bloom: cast and resolution
+ok 152 - Expansion G076 Settlement Bloom: cast and resolution
+  ---
+  duration_ms: 0.966706
+  type: 'test'
+  ...
+# Subtest: Expansion N023 Stonewall Bastion: cast and resolution
+ok 153 - Expansion N023 Stonewall Bastion: cast and resolution
+  ---
+  duration_ms: 0.748911
+  type: 'test'
+  ...
+# Subtest: Expansion N024 Frontier Workshop: cast and resolution
+ok 154 - Expansion N024 Frontier Workshop: cast and resolution
+  ---
+  duration_ms: 0.686282
+  type: 'test'
+  ...
+# Subtest: Expansion N025 Siege Automaton: cast and resolution
+ok 155 - Expansion N025 Siege Automaton: cast and resolution
+  ---
+  duration_ms: 0.640846
+  type: 'test'
+  ...
+# Subtest: Expansion N026 Field Repairs: cast and resolution
+ok 156 - Expansion N026 Field Repairs: cast and resolution
+  ---
+  duration_ms: 0.631038
+  type: 'test'
+  ...
+# Subtest: Expansion N027 Supply Expedition: cast and resolution
+ok 157 - Expansion N027 Supply Expedition: cast and resolution
+  ---
+  duration_ms: 0.917285
+  type: 'test'
+  ...
+# Subtest: Expansion N028 Marching Orders: cast and resolution
+ok 158 - Expansion N028 Marching Orders: cast and resolution
+  ---
+  duration_ms: 0.777524
+  type: 'test'
+  ...
+# Subtest: Expansion W001 Dawnstone: cast and resolution
+ok 159 - Expansion W001 Dawnstone: cast and resolution
+  ---
+  duration_ms: 0.95393
+  type: 'test'
+  ...
+# Subtest: Expansion W002 Sunward Recruit: cast and resolution
+ok 160 - Expansion W002 Sunward Recruit: cast and resolution
+  ---
+  duration_ms: 0.801562
+  type: 'test'
+  ...
+# Subtest: Expansion W003 Sanctum Squire: cast and resolution
+ok 161 - Expansion W003 Sanctum Squire: cast and resolution
+  ---
+  duration_ms: 0.887623
+  type: 'test'
+  ...
+# Subtest: Expansion W004 Shieldline Guard: cast and resolution
+ok 162 - Expansion W004 Shieldline Guard: cast and resolution
+  ---
+  duration_ms: 1.428057
+  type: 'test'
+  ...
+# Subtest: Expansion W005 Dawnfield Scout: cast and resolution
+ok 163 - Expansion W005 Dawnfield Scout: cast and resolution
+  ---
+  duration_ms: 0.750116
+  type: 'test'
+  ...
+# Subtest: Expansion W006 Chapel Attendant: cast and resolution
+ok 164 - Expansion W006 Chapel Attendant: cast and resolution
+  ---
+  duration_ms: 0.723753
+  type: 'test'
+  ...
+# Subtest: Expansion W007 Silver Banneret: cast and resolution
+ok 165 - Expansion W007 Silver Banneret: cast and resolution
+  ---
+  duration_ms: 0.784408
+  type: 'test'
+  ...
+# Subtest: Expansion W008 Oathbound Knight: cast and resolution
+ok 166 - Expansion W008 Oathbound Knight: cast and resolution
+  ---
+  duration_ms: 0.791899
+  type: 'test'
+  ...
+# Subtest: Expansion W009 Sanctum Captain: cast and resolution
+ok 167 - Expansion W009 Sanctum Captain: cast and resolution
+  ---
+  duration_ms: 0.909382
+  type: 'test'
+  ...
+# Subtest: Expansion W010 Merciful Warden: cast and resolution
+ok 168 - Expansion W010 Merciful Warden: cast and resolution
+  ---
+  duration_ms: 0.764191
+  type: 'test'
+  ...
+# Subtest: Expansion W011 Radiant Chaplain: cast and resolution
+ok 169 - Expansion W011 Radiant Chaplain: cast and resolution
+  ---
+  duration_ms: 0.742119
+  type: 'test'
+  ...
+# Subtest: Expansion W012 Citadel Champion: cast and resolution
+ok 170 - Expansion W012 Citadel Champion: cast and resolution
+  ---
+  duration_ms: 0.896107
+  type: 'test'
+  ...
+# Subtest: Expansion W013 Dawnshield Titan: cast and resolution
+ok 171 - Expansion W013 Dawnshield Titan: cast and resolution
+  ---
+  duration_ms: 0.595966
+  type: 'test'
+  ...
+# Subtest: Expansion W014 Oathkeeper Seraph: cast and resolution
+ok 172 - Expansion W014 Oathkeeper Seraph: cast and resolution
+  ---
+  duration_ms: 0.825122
+  type: 'test'
+  ...
+# Subtest: Expansion W015 Radiant Guard: cast and resolution
+ok 173 - Expansion W015 Radiant Guard: cast and resolution
+  ---
+  duration_ms: 0.896429
+  type: 'test'
+  ...
+# Subtest: Expansion W016 Sanctuary Veil: cast and resolution
+ok 174 - Expansion W016 Sanctuary Veil: cast and resolution
+  ---
+  duration_ms: 1.203839
+  type: 'test'
+  ...
+# Subtest: Expansion W017 Stand Together: cast and resolution
+ok 175 - Expansion W017 Stand Together: cast and resolution
+  ---
+  duration_ms: 0.980393
+  type: 'test'
+  ...
+# Subtest: Expansion W018 Dawn Prayer: cast and resolution
+ok 176 - Expansion W018 Dawn Prayer: cast and resolution
+  ---
+  duration_ms: 0.741269
+  type: 'test'
+  ...
+# Subtest: Expansion W019 Rally the Watch: cast and resolution
+ok 177 - Expansion W019 Rally the Watch: cast and resolution
+  ---
+  duration_ms: 0.814491
+  type: 'test'
+  ...
+# Subtest: Expansion W020 Judgment of Steel: cast and resolution
+ok 178 - Expansion W020 Judgment of Steel: cast and resolution
+  ---
+  duration_ms: 1.608355
+  type: 'test'
+  ...
+# Subtest: Expansion W021 Sacred Repairs: cast and resolution
+ok 179 - Expansion W021 Sacred Repairs: cast and resolution
+  ---
+  duration_ms: 0.932958
+  type: 'test'
+  ...
+# Subtest: Expansion W022 Hold the Line: cast and resolution
+ok 180 - Expansion W022 Hold the Line: cast and resolution
+  ---
+  duration_ms: 0.692273
+  type: 'test'
+  ...
+# Subtest: Expansion W023 Renewed Oath: cast and resolution
+ok 181 - Expansion W023 Renewed Oath: cast and resolution
+  ---
+  duration_ms: 1.417181
+  type: 'test'
+  ...
+# Subtest: Expansion W024 Sanctum Barracks: cast and resolution
+ok 182 - Expansion W024 Sanctum Barracks: cast and resolution
+  ---
+  duration_ms: 0.964704
+  type: 'test'
+  ...
+# Subtest: Expansion W025 Dawnshield Tower: cast and resolution
+ok 183 - Expansion W025 Dawnshield Tower: cast and resolution
+  ---
+  duration_ms: 0.697205
+  type: 'test'
+  ...
+# Subtest: Expansion W026 Chapel of Renewal: cast and resolution
+ok 184 - Expansion W026 Chapel of Renewal: cast and resolution
+  ---
+  duration_ms: 0.639501
+  type: 'test'
+  ...
+# Subtest: Expansion W027 Banner of Unity: cast and resolution
+ok 185 - Expansion W027 Banner of Unity: cast and resolution
+  ---
+  duration_ms: 1.909995
+  type: 'test'
+  ...
+# Subtest: Expansion W028 Aurelia, the Dawnwarden: cast and resolution
+ok 186 - Expansion W028 Aurelia, the Dawnwarden: cast and resolution
+  ---
+  duration_ms: 1.105674
+  type: 'test'
+  ...
+# Subtest: Expansion W029 Seraphine, Voice of Unity: cast and resolution
+ok 187 - Expansion W029 Seraphine, Voice of Unity: cast and resolution
+  ---
+  duration_ms: 0.762892
+  type: 'test'
+  ...
+# Subtest: Expansion W030 Garrick, Citadel Oathkeeper: cast and resolution
+ok 188 - Expansion W030 Garrick, Citadel Oathkeeper: cast and resolution
+  ---
+  duration_ms: 0.825584
+  type: 'test'
+  ...
+# Subtest: Expansion U001 Aetherwell: cast and resolution
+ok 189 - Expansion U001 Aetherwell: cast and resolution
+  ---
+  duration_ms: 0.497599
+  type: 'test'
+  ...
+# Subtest: Expansion U002 Mist Initiate: cast and resolution
+ok 190 - Expansion U002 Mist Initiate: cast and resolution
+  ---
+  duration_ms: 0.714772
+  type: 'test'
+  ...
+# Subtest: Expansion U003 Aether Scholar: cast and resolution
+ok 191 - Expansion U003 Aether Scholar: cast and resolution
+  ---
+  duration_ms: 1.713117
+  type: 'test'
+  ...
+# Subtest: Expansion U004 Mirror Scout: cast and resolution
+ok 192 - Expansion U004 Mirror Scout: cast and resolution
+  ---
+  duration_ms: 1.062899
+  type: 'test'
+  ...
+# Subtest: Expansion U005 Mistbound Sentinel: cast and resolution
+ok 193 - Expansion U005 Mistbound Sentinel: cast and resolution
+  ---
+  duration_ms: 0.743876
+  type: 'test'
+  ...
+# Subtest: Expansion U006 Illusion Weaver: cast and resolution
+ok 194 - Expansion U006 Illusion Weaver: cast and resolution
+  ---
+  duration_ms: 1.144619
+  type: 'test'
+  ...
+# Subtest: Expansion U007 Rune Analyst: cast and resolution
+ok 195 - Expansion U007 Rune Analyst: cast and resolution
+  ---
+  duration_ms: 1.97039
+  type: 'test'
+  ...
+# Subtest: Expansion U008 Tide of Thought Adept: cast and resolution
+ok 196 - Expansion U008 Tide of Thought Adept: cast and resolution
+  ---
+  duration_ms: 1.000531
+  type: 'test'
+  ...
+# Subtest: Expansion U009 Echo Archivist: cast and resolution
+ok 197 - Expansion U009 Echo Archivist: cast and resolution
+  ---
+  duration_ms: 1.46146
+  type: 'test'
+  ...
+# Subtest: Expansion U010 Mirrorbound Captain: cast and resolution
+ok 198 - Expansion U010 Mirrorbound Captain: cast and resolution
+  ---
+  duration_ms: 0.899224
+  type: 'test'
+  ...
+# Subtest: Expansion U011 Aether Disruptor: cast and resolution
+ok 199 - Expansion U011 Aether Disruptor: cast and resolution
+  ---
+  duration_ms: 1.100043
+  type: 'test'
+  ...
+# Subtest: Expansion U012 Veiled Colossus: cast and resolution
+ok 200 - Expansion U012 Veiled Colossus: cast and resolution
+  ---
+  duration_ms: 1.861037
+  type: 'test'
+  ...
+# Subtest: Expansion U013 Mistway Guide: cast and resolution
+ok 201 - Expansion U013 Mistway Guide: cast and resolution
+  ---
+  duration_ms: 0.745792
+  type: 'test'
+  ...
+# Subtest: Expansion U014 Sapphire Savant: cast and resolution
+ok 202 - Expansion U014 Sapphire Savant: cast and resolution
+  ---
+  duration_ms: 1.021594
+  type: 'test'
+  ...
+# Subtest: Expansion U015 Arcane Denial: cast and resolution
+ok 203 - Expansion U015 Arcane Denial: cast and resolution
+  ---
+  duration_ms: 0.979427
+  type: 'test'
+  ...
+# Subtest: Expansion U016 Disrupt Summoning: cast and resolution
+ok 204 - Expansion U016 Disrupt Summoning: cast and resolution
+  ---
+  duration_ms: 0.865286
+  type: 'test'
+  ...
+# Subtest: Expansion U017 Unravel Design: cast and resolution
+ok 205 - Expansion U017 Unravel Design: cast and resolution
+  ---
+  duration_ms: 1.019004
+  type: 'test'
+  ...
+# Subtest: Expansion U018 Return to Mist: cast and resolution
+ok 206 - Expansion U018 Return to Mist: cast and resolution
+  ---
+  duration_ms: 0.773823
+  type: 'test'
+  ...
+# Subtest: Expansion U019 Arcane Retreat: cast and resolution
+ok 207 - Expansion U019 Arcane Retreat: cast and resolution
+  ---
+  duration_ms: 0.876058
+  type: 'test'
+  ...
+# Subtest: Expansion U020 Study the Aether: cast and resolution
+ok 208 - Expansion U020 Study the Aether: cast and resolution
+  ---
+  duration_ms: 0.943025
+  type: 'test'
+  ...
+# Subtest: Expansion U021 Foresee: cast and resolution
+ok 209 - Expansion U021 Foresee: cast and resolution
+  ---
+  duration_ms: 1.074702
+  type: 'test'
+  ...
+# Subtest: Expansion U022 Mirror Muster: cast and resolution
+ok 210 - Expansion U022 Mirror Muster: cast and resolution
+  ---
+  duration_ms: 1.033334
+  type: 'test'
+  ...
+# Subtest: Expansion U023 Binding Current: cast and resolution
+ok 211 - Expansion U023 Binding Current: cast and resolution
+  ---
+  duration_ms: 0.787108
+  type: 'test'
+  ...
+# Subtest: Expansion U024 Arcanum Barracks: cast and resolution
+ok 212 - Expansion U024 Arcanum Barracks: cast and resolution
+  ---
+  duration_ms: 1.756599
+  type: 'test'
+  ...
+# Subtest: Expansion U025 Sapphire Archive: cast and resolution
+ok 213 - Expansion U025 Sapphire Archive: cast and resolution
+  ---
+  duration_ms: 1.133208
+  type: 'test'
+  ...
+# Subtest: Expansion U026 Mistward Spire: cast and resolution
+ok 214 - Expansion U026 Mistward Spire: cast and resolution
+  ---
+  duration_ms: 0.965133
+  type: 'test'
+  ...
+# Subtest: Expansion U027 Mirror Lens: cast and resolution
+ok 215 - Expansion U027 Mirror Lens: cast and resolution
+  ---
+  duration_ms: 1.625215
+  type: 'test'
+  ...
+# Subtest: Expansion U028 Vaelis, Master of the Stack: cast and resolution
+ok 216 - Expansion U028 Vaelis, Master of the Stack: cast and resolution
+  ---
+  duration_ms: 0.939506
+  type: 'test'
+  ...
+# Subtest: Expansion U029 Miralith, Weaver of Echoes: cast and resolution
+ok 217 - Expansion U029 Miralith, Weaver of Echoes: cast and resolution
+  ---
+  duration_ms: 0.973091
+  type: 'test'
+  ...
+# Subtest: Expansion U030 Thessan, the Grand Archivist: cast and resolution
+ok 218 - Expansion U030 Thessan, the Grand Archivist: cast and resolution
+  ---
+  duration_ms: 1.975898
+  type: 'test'
+  ...
+# Subtest: Expansion B001 Gravestone: cast and resolution
+ok 219 - Expansion B001 Gravestone: cast and resolution
+  ---
+  duration_ms: 0.519332
+  type: 'test'
+  ...
+# Subtest: Expansion B002 Graveyard Rat: cast and resolution
+ok 220 - Expansion B002 Graveyard Rat: cast and resolution
+  ---
+  duration_ms: 0.845275
+  type: 'test'
+  ...
+# Subtest: Expansion B003 Hollow Acolyte: cast and resolution
+ok 221 - Expansion B003 Hollow Acolyte: cast and resolution
+  ---
+  duration_ms: 0.711748
+  type: 'test'
+  ...
+# Subtest: Expansion B004 Boneblade Raider: cast and resolution
+ok 222 - Expansion B004 Boneblade Raider: cast and resolution
+  ---
+  duration_ms: 0.850408
+  type: 'test'
+  ...
+# Subtest: Expansion B005 Crypt Guardian: cast and resolution
+ok 223 - Expansion B005 Crypt Guardian: cast and resolution
+  ---
+  duration_ms: 0.759993
+  type: 'test'
+  ...
+# Subtest: Expansion B006 Graveborn Harvester: cast and resolution
+ok 224 - Expansion B006 Graveborn Harvester: cast and resolution
+  ---
+  duration_ms: 1.407183
+  type: 'test'
+  ...
+# Subtest: Expansion B007 Blood Pact Adept: cast and resolution
+ok 225 - Expansion B007 Blood Pact Adept: cast and resolution
+  ---
+  duration_ms: 0.699538
+  type: 'test'
+  ...
+# Subtest: Expansion B008 Rotwood Stalker: cast and resolution
+ok 226 - Expansion B008 Rotwood Stalker: cast and resolution
+  ---
+  duration_ms: 0.775533
+  type: 'test'
+  ...
+# Subtest: Expansion B009 Crypt Summoner: cast and resolution
+ok 227 - Expansion B009 Crypt Summoner: cast and resolution
+  ---
+  duration_ms: 0.709718
+  type: 'test'
+  ...
+# Subtest: Expansion B010 Ashen Revenant: cast and resolution
+ok 228 - Expansion B010 Ashen Revenant: cast and resolution
+  ---
+  duration_ms: 0.484692
+  type: 'test'
+  ...
+# Subtest: Expansion B011 Soul Collector: cast and resolution
+ok 229 - Expansion B011 Soul Collector: cast and resolution
+  ---
+  duration_ms: 0.368373
+  type: 'test'
+  ...
+# Subtest: Expansion B012 Dread Legionnaire: cast and resolution
+ok 230 - Expansion B012 Dread Legionnaire: cast and resolution
+  ---
+  duration_ms: 0.421453
+  type: 'test'
+  ...
+# Subtest: Expansion B013 Plaguebound Horror: cast and resolution
+ok 231 - Expansion B013 Plaguebound Horror: cast and resolution
+  ---
+  duration_ms: 0.830022
+  type: 'test'
+  ...
+# Subtest: Expansion B014 Lord of the Crypt: cast and resolution
+ok 232 - Expansion B014 Lord of the Crypt: cast and resolution
+  ---
+  duration_ms: 1.021104
+  type: 'test'
+  ...
+# Subtest: Expansion B015 Grave Offering: cast and resolution
+ok 233 - Expansion B015 Grave Offering: cast and resolution
+  ---
+  duration_ms: 0.914071
+  type: 'test'
+  ...
+# Subtest: Expansion B016 Blood Bargain: cast and resolution
+ok 234 - Expansion B016 Blood Bargain: cast and resolution
+  ---
+  duration_ms: 0.488345
+  type: 'test'
+  ...
+# Subtest: Expansion B017 Soul Siphon: cast and resolution
+ok 235 - Expansion B017 Soul Siphon: cast and resolution
+  ---
+  duration_ms: 0.379534
+  type: 'test'
+  ...
+# Subtest: Expansion B018 Fatal Decree: cast and resolution
+ok 236 - Expansion B018 Fatal Decree: cast and resolution
+  ---
+  duration_ms: 0.715506
+  type: 'test'
+  ...
+# Subtest: Expansion B019 Raise the Fallen: cast and resolution
+ok 237 - Expansion B019 Raise the Fallen: cast and resolution
+  ---
+  duration_ms: 1.346072
+  type: 'test'
+  ...
+# Subtest: Expansion B020 Grave Recall: cast and resolution
+ok 238 - Expansion B020 Grave Recall: cast and resolution
+  ---
+  duration_ms: 0.656278
+  type: 'test'
+  ...
+# Subtest: Expansion B021 Blight the Land: cast and resolution
+ok 239 - Expansion B021 Blight the Land: cast and resolution
+  ---
+  duration_ms: 0.849402
+  type: 'test'
+  ...
+# Subtest: Expansion B022 Final Tribute: cast and resolution
+ok 240 - Expansion B022 Final Tribute: cast and resolution
+  ---
+  duration_ms: 1.124502
+  type: 'test'
+  ...
+# Subtest: Expansion B023 March of Bones: cast and resolution
+ok 241 - Expansion B023 March of Bones: cast and resolution
+  ---
+  duration_ms: 1.038426
+  type: 'test'
+  ...
+# Subtest: Expansion B024 Hollow Barracks: cast and resolution
+ok 242 - Expansion B024 Hollow Barracks: cast and resolution
+  ---
+  duration_ms: 0.899384
+  type: 'test'
+  ...
+# Subtest: Expansion B025 Crypt of Whispers: cast and resolution
+ok 243 - Expansion B025 Crypt of Whispers: cast and resolution
+  ---
+  duration_ms: 0.924866
+  type: 'test'
+  ...
+# Subtest: Expansion B026 Blight Altar: cast and resolution
+ok 244 - Expansion B026 Blight Altar: cast and resolution
+  ---
+  duration_ms: 0.819836
+  type: 'test'
+  ...
+# Subtest: Expansion B027 Covenant of Ashes: cast and resolution
+ok 245 - Expansion B027 Covenant of Ashes: cast and resolution
+  ---
+  duration_ms: 1.264322
+  type: 'test'
+  ...
+# Subtest: Expansion B028 Morvath, Lord of the Fallen: cast and resolution
+ok 246 - Expansion B028 Morvath, Lord of the Fallen: cast and resolution
+  ---
+  duration_ms: 0.808521
+  type: 'test'
+  ...
+# Subtest: Expansion B029 Nyssara, the Graveweaver: cast and resolution
+ok 247 - Expansion B029 Nyssara, the Graveweaver: cast and resolution
+  ---
+  duration_ms: 0.782211
+  type: 'test'
+  ...
+# Subtest: Expansion B030 Vhalek, Crown of Blight: cast and resolution
+ok 248 - Expansion B030 Vhalek, Crown of Blight: cast and resolution
+  ---
+  duration_ms: 0.753632
+  type: 'test'
+  ...
+# Subtest: Expansion P001 Riftstone: cast and resolution
+ok 249 - Expansion P001 Riftstone: cast and resolution
+  ---
+  duration_ms: 0.917296
+  type: 'test'
+  ...
+# Subtest: Expansion P002 Void Initiate: cast and resolution
+ok 250 - Expansion P002 Void Initiate: cast and resolution
+  ---
+  duration_ms: 1.045772
+  type: 'test'
+  ...
+# Subtest: Expansion P003 Rift Scout: cast and resolution
+ok 251 - Expansion P003 Rift Scout: cast and resolution
+  ---
+  duration_ms: 0.935663
+  type: 'test'
+  ...
+# Subtest: Expansion P004 Phase Adept: cast and resolution
+ok 252 - Expansion P004 Phase Adept: cast and resolution
+  ---
+  duration_ms: 0.907313
+  type: 'test'
+  ...
+# Subtest: Expansion P005 Astral Sentinel: cast and resolution
+ok 253 - Expansion P005 Astral Sentinel: cast and resolution
+  ---
+  duration_ms: 0.796716
+  type: 'test'
+  ...
+# Subtest: Expansion P006 Void Caller: cast and resolution
+ok 254 - Expansion P006 Void Caller: cast and resolution
+  ---
+  duration_ms: 0.711568
+  type: 'test'
+  ...
+# Subtest: Expansion P007 Riftway Stalker: cast and resolution
+ok 255 - Expansion P007 Riftway Stalker: cast and resolution
+  ---
+  duration_ms: 0.633875
+  type: 'test'
+  ...
+# Subtest: Expansion P008 Chronicle Scribe: cast and resolution
+ok 256 - Expansion P008 Chronicle Scribe: cast and resolution
+  ---
+  duration_ms: 1.737045
+  type: 'test'
+  ...
+# Subtest: Expansion P009 Echo Warden: cast and resolution
+ok 257 - Expansion P009 Echo Warden: cast and resolution
+  ---
+  duration_ms: 1.087688
+  type: 'test'
+  ...
+# Subtest: Expansion P010 Dimensional Hunter: cast and resolution
+ok 258 - Expansion P010 Dimensional Hunter: cast and resolution
+  ---
+  duration_ms: 0.794805
+  type: 'test'
+  ...
+# Subtest: Expansion P011 Voidglass Oracle: cast and resolution
+ok 259 - Expansion P011 Voidglass Oracle: cast and resolution
+  ---
+  duration_ms: 0.612029
+  type: 'test'
+  ...
+# Subtest: Expansion P012 Riftborne Colossus: cast and resolution
+ok 260 - Expansion P012 Riftborne Colossus: cast and resolution
+  ---
+  duration_ms: 0.461868
+  type: 'test'
+  ...
+# Subtest: Expansion P013 Astral Marauder: cast and resolution
+ok 261 - Expansion P013 Astral Marauder: cast and resolution
+  ---
+  duration_ms: 0.350338
+  type: 'test'
+  ...
+# Subtest: Expansion P014 Paradox Titan: cast and resolution
+ok 262 - Expansion P014 Paradox Titan: cast and resolution
+  ---
+  duration_ms: 0.824227
+  type: 'test'
+  ...
+# Subtest: Expansion P015 Dimensional Step: cast and resolution
+ok 263 - Expansion P015 Dimensional Step: cast and resolution
+  ---
+  duration_ms: 0.739252
+  type: 'test'
+  ...
+# Subtest: Expansion P016 Phase Veil: cast and resolution
+ok 264 - Expansion P016 Phase Veil: cast and resolution
+  ---
+  duration_ms: 0.829286
+  type: 'test'
+  ...
+# Subtest: Expansion P017 Void Sentence: cast and resolution
+ok 265 - Expansion P017 Void Sentence: cast and resolution
+  ---
+  duration_ms: 0.625901
+  type: 'test'
+  ...
+# Subtest: Expansion P018 Rift Prison: cast and resolution
+ok 266 - Expansion P018 Rift Prison: cast and resolution
+  ---
+  duration_ms: 0.430697
+  type: 'test'
+  ...
+# Subtest: Expansion P019 Echo of Tomorrow: cast and resolution
+ok 267 - Expansion P019 Echo of Tomorrow: cast and resolution
+  ---
+  duration_ms: 0.526314
+  type: 'test'
+  ...
+# Subtest: Expansion P020 Temporal Strike: cast and resolution
+ok 268 - Expansion P020 Temporal Strike: cast and resolution
+  ---
+  duration_ms: 0.403687
+  type: 'test'
+  ...
+# Subtest: Expansion P021 Dimensional Muster: cast and resolution
+ok 269 - Expansion P021 Dimensional Muster: cast and resolution
+  ---
+  duration_ms: 0.592513
+  type: 'test'
+  ...
+# Subtest: Expansion P022 Rift Reversal: cast and resolution
+ok 270 - Expansion P022 Rift Reversal: cast and resolution
+  ---
+  duration_ms: 0.719196
+  type: 'test'
+  ...
+# Subtest: Expansion P023 Reality Fracture: cast and resolution
+ok 271 - Expansion P023 Reality Fracture: cast and resolution
+  ---
+  duration_ms: 0.793445
+  type: 'test'
+  ...
+# Subtest: Expansion P024 Riftgate Barracks: cast and resolution
+ok 272 - Expansion P024 Riftgate Barracks: cast and resolution
+  ---
+  duration_ms: 0.504544
+  type: 'test'
+  ...
+# Subtest: Expansion P025 Astral Observatory: cast and resolution
+ok 273 - Expansion P025 Astral Observatory: cast and resolution
+  ---
+  duration_ms: 0.350307
+  type: 'test'
+  ...
+# Subtest: Expansion P026 Voidward Spire: cast and resolution
+ok 274 - Expansion P026 Voidward Spire: cast and resolution
+  ---
+  duration_ms: 0.385239
+  type: 'test'
+  ...
+# Subtest: Expansion P027 Paradox Engine: cast and resolution
+ok 275 - Expansion P027 Paradox Engine: cast and resolution
+  ---
+  duration_ms: 1.121214
+  type: 'test'
+  ...
+# Subtest: Expansion P028 Xyrel, the Riftwalker: cast and resolution
+ok 276 - Expansion P028 Xyrel, the Riftwalker: cast and resolution
+  ---
+  duration_ms: 0.641464
+  type: 'test'
+  ...
+# Subtest: Expansion P029 Ilyth, Keeper of the Void: cast and resolution
+ok 277 - Expansion P029 Ilyth, Keeper of the Void: cast and resolution
+  ---
+  duration_ms: 0.4494
+  type: 'test'
+  ...
+# Subtest: Expansion P030 Chronara, the Unwritten: cast and resolution
+ok 278 - Expansion P030 Chronara, the Unwritten: cast and resolution
+  ---
+  duration_ms: 0.346801
+  type: 'test'
+  ...
+# Subtest: 430 collectibles, 13 tokens, canonical legal starters and variants
+ok 279 - 430 collectibles, 13 tokens, canonical legal starters and variants
+  ---
+  duration_ms: 3.222859
+  type: 'test'
+  ...
+# Subtest: stack LIFO, priority passes reset, Barkskin saves targeted creature
+ok 280 - stack LIFO, priority passes reset, Barkskin saves targeted creature
+  ---
+  duration_ms: 3.059253
+  type: 'test'
+  ...
+# Subtest: resources special, off-turn mana, failed cost leaves hand unchanged
+ok 281 - resources special, off-turn mana, failed cost leaves hand unchanged
+  ---
+  duration_ms: 0.813236
+  type: 'test'
+  ...
+# Subtest: illegal target on resolution fizzles with cost paid
+ok 282 - illegal target on resolution fizzles with cost paid
+  ---
+  duration_ms: 1.005719
+  type: 'test'
+  ...
+# Subtest: shield absorbs damage, expiration clears damage and modifiers
+ok 283 - shield absorbs damage, expiration clears damage and modifiers
+  ---
+  duration_ms: 2.406957
+  type: 'test'
+  ...
+# Subtest: summon trigger, spark token expires, token not discarded
+ok 284 - summon trigger, spark token expires, token not discarded
+  ---
+  duration_ms: 2.535803
+  type: 'test'
+  ...
+# Subtest: Grove Matron death triggers after source leaves
+ok 285 - Grove Matron death triggers after source leaves
+  ---
+  duration_ms: 0.925873
+  type: 'test'
+  ...
+# Subtest: activated abilities and permanent counters
+ok 286 - activated abilities and permanent counters
+  ---
+  duration_ms: 1.098999
+  type: 'test'
+  ...
+# Subtest: capture commits only after window, two personal checkpoints and contested income
+ok 287 - capture commits only after window, two personal checkpoints and contested income
+  ---
+  duration_ms: 4.038451
+  type: 'test'
+  ...
+# Subtest: remove last occupier before capture interrupts claim
+ok 288 - remove last occupier before capture interrupts claim
+  ---
+  duration_ms: 2.079722
+  type: 'test'
+  ...
+# Subtest: combat simultaneous, defender retaliates only once
+ok 289 - combat simultaneous, defender retaliates only once
+  ---
+  duration_ms: 1.071659
+  type: 'test'
+  ...
+# Subtest: Guardian intercept remains blocked if removed before damage
+ok 290 - Guardian intercept remains blocked if removed before damage
+  ---
+  duration_ms: 1.27576
+  type: 'test'
+  ...
+# Subtest: off-priority rejected and capital victory
+ok 291 - off-priority rejected and capital victory
+  ---
+  duration_ms: 0.669456
+  type: 'test'
+  ...
+# Subtest: legacy match snapshot is read-only and private
+ok 292 - legacy match snapshot is read-only and private
+  ---
+  duration_ms: 0.277107
+  type: 'test'
+  ...
+# Subtest: HTTP accounts, private room, turn validation and persistence after restart
+ok 293 - HTTP accounts, private room, turn validation and persistence after restart
+  ---
+  duration_ms: 973.698448
+  type: 'test'
+  ...
+# Subtest: roadmap numerical comparison: every one of 150 official collectible IDs
+ok 294 - roadmap numerical comparison: every one of 150 official collectible IDs
+  ---
+  duration_ms: 3.479836
+  type: 'test'
+  ...
+# Subtest: canonical names and printed colored costs on changed core cards
+ok 295 - canonical names and printed colored costs on changed core cards
+  ---
+  duration_ms: 0.404185
+  type: 'test'
+  ...
+# Subtest: exact starter and variant deck recipes
+ok 296 - exact starter and variant deck recipes
+  ---
+  duration_ms: 0.80406
+  type: 'test'
+  ...
+# Subtest: canonical map has symmetric capital routes; no linear adjacency
+ok 297 - canonical map has symmetric capital routes; no linear adjacency
+  ---
+  duration_ms: 0.351063
+  type: 'test'
+  ...
+# Subtest: deployment at own capital; movement can enter enemy capital and retreat from contested territory
+ok 298 - deployment at own capital; movement can enter enemy capital and retreat from contested territory
+  ---
+  duration_ms: 7.637261
+  type: 'test'
+  ...
+# Subtest: Firebolt rejects capitals and friendly targets, damage 2 with paid cost
+ok 299 - Firebolt rejects capitals and friendly targets, damage 2 with paid cost
+  ---
+  duration_ms: 1.796398
+  type: 'test'
+  ...
+# Subtest: Cinder Imp and Emberwing Drake trigger only local enemy creature damage
+ok 300 - Cinder Imp and Emberwing Drake trigger only local enemy creature damage
+  ---
+  duration_ms: 2.724301
+  type: 'test'
+  ...
+# Subtest: Scorched Earth hits friend and foe, and Incinerate deals exactly four
+ok 301 - Scorched Earth hits friend and foe, and Incinerate deals exactly four
+  ---
+  duration_ms: 1.417654
+  type: 'test'
+  ...
+# Subtest: Forced March is immediate extra adjacent movement, no ready reset
+ok 302 - Forced March is immediate extra adjacent movement, no ready reset
+  ---
+  duration_ms: 1.413823
+  type: 'test'
+  ...
+# Subtest: Natural Growth, Nature’s Strength, Healing Rain and Renewed Earth
+ok 303 - Natural Growth, Nature’s Strength, Healing Rain and Renewed Earth
+  ---
+  duration_ms: 3.29373
+  type: 'test'
+  ...
+# Subtest: Root Bind blocks the target controller’s next turn of movement
+ok 304 - Root Bind blocks the target controller’s next turn of movement
+  ---
+  duration_ms: 2.987887
+  type: 'test'
+  ...
+# Subtest: static original artifacts and enchantments use correct territorial effects
+ok 305 - static original artifacts and enchantments use correct territorial effects
+  ---
+  duration_ms: 1.255378
+  type: 'test'
+  ...
+# Subtest: Kael buffs another local attacker once and Warborn Berserker gets attacking bonus
+ok 306 - Kael buffs another local attacker once and Warborn Berserker gets attacking bonus
+  ---
+  duration_ms: 1.650742
+  type: 'test'
+  ...
+# Subtest: Thalara and Hydra grow at End, with owner trigger ordering and target choice
+ok 307 - Thalara and Hydra grow at End, with owner trigger ordering and target choice
+  ---
+  duration_ms: 1.57268
+  type: 'test'
+  ...
+# Subtest: Expedition Supplies draws one; Compass grants extra movement without mana
+ok 308 - Expedition Supplies draws one; Compass grants extra movement without mana
+  ---
+  duration_ms: 1.419704
+  type: 'test'
+  ...
+# Subtest: Ancient Crossroads offers private optional loot instead of a third mana
+ok 309 - Ancient Crossroads offers private optional loot instead of a third mana
+  ---
+  duration_ms: 1.021483
+  type: 'test'
+  ...
+# Subtest: end hand limit pauses for private discards until seven remain
+ok 310 - end hand limit pauses for private discards until seven remain
+  ---
+  duration_ms: 1.276911
+  type: 'test'
+  ...
+# Subtest: capital assault requires occupation, supports ordinary multiple blockers and damage division
+ok 311 - capital assault requires occupation, supports ordinary multiple blockers and damage division
+  ---
+  duration_ms: 2.673714
+  type: 'test'
+  ...
+# Subtest: commander exile and replacement choices preserve tax, identity and new zone entry
+ok 312 - commander exile and replacement choices preserve tax, identity and new zone entry
+  ---
+  duration_ms: 1.863419
+  type: 'test'
+  ...
+# Subtest: legendary artifact copies offer a keep choice
+ok 313 - legendary artifact copies offer a keep choice
+  ---
+  duration_ms: 0.527723
+  type: 'test'
+  ...
+# Subtest: search can decline, private choices and stale action version are enforced
+ok 314 - search can decline, private choices and stale action version are enforced
+  ---
+  duration_ms: 0.708283
+  type: 'test'
+  ...
+# Subtest: auto-pass conservative: no action only; potential reactions and resources stop it
+ok 315 - auto-pass conservative: no action only; potential reactions and resources stop it
+  ---
+  duration_ms: 0.713066
+  type: 'test'
+  ...
+# Subtest: public event IDs increase and hidden draws omit card identity
+ok 316 - public event IDs increase and hidden draws omit card identity
+  ---
+  duration_ms: 0.371988
+  type: 'test'
+  ...
+1..316
+# tests 316
+# suites 0
+# pass 316
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1384.549388

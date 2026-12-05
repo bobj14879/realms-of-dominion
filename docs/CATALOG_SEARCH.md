@@ -1,0 +1,2 @@
+# Catalog search
+`src/library.js` builds an in-memory normalized index of IDs, names, type, rules, rarity, printed cost, identity, alternate-face name and mechanic tags. Combined filters and stable sorting operate on the index; the browser pages results in groups of 40. Catalog version is published with the API response. No per-card database queries. Performance and accessibility targets have not been measured.

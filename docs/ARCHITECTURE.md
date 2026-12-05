@@ -1,2 +1,5 @@
 # Architecture
 Browser (`public/app.js`) dispatches actions into `src/game.js` for guest/local matches or `src/server.js` authenticated room actions. Rules engine is deterministic and has no external I/O. Server clones store state before transaction; local client clones match before action. `view` redacts opposing hand and library order. `src/cards.js` owns immutable definitions and adjacency; `src/art-map.js` owns paths. `src/store.js` provides serialized local JSON or Supabase revisioned snapshot persistence. Render serves same modules to browser and tests. See DEVELOPMENT.md.
+
+## v0.7.0 cumulative supplement
+See `RELEASE_AUDIT_v0.7.0.md`, `COLOR_IDENTITIES.md`, `ONLINE_PROTOCOL.md`, `expansion-catalog.json`, `src/cards.js`, `src/game.js`, `tests/expansion.test.js` and the current README. This supplement supersedes earlier release counts and deployment version; older sections describe historical baseline. Both formats and both maps are supported; ruleset 0.7.0 archives incompatible earlier matches.

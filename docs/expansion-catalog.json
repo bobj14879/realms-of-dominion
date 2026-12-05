@@ -1,0 +1,2582 @@
+[
+  [
+    "R065",
+    "Emberfront Barracks",
+    "Structure",
+    3,
+    0,
+    0,
+    "barracks",
+    "Forward deployment.",
+    "Uncommon",
+    {
+      "printedCost": "2R",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "durability": 6
+    }
+  ],
+  [
+    "R066",
+    "Ashen Watchtower",
+    "Structure",
+    3,
+    0,
+    0,
+    "watchtower",
+    "Once each global turn when an enemy creature enters here, deal 1 damage to that creature; recheck locality.",
+    "Uncommon",
+    {
+      "printedCost": "2R",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "durability": 4
+    }
+  ],
+  [
+    "R067",
+    "Furnace Outpost",
+    "Structure",
+    3,
+    0,
+    0,
+    "outpost",
+    "During own Production, generate 1 Red resource (territory income cap).",
+    "Uncommon",
+    {
+      "printedCost": "2R",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "durability": 4
+    }
+  ],
+  [
+    "R068",
+    "Warforge",
+    "Structure",
+    4,
+    0,
+    0,
+    "warforge",
+    "Friendly creatures here get +1 attack while attacking.",
+    "Rare",
+    {
+      "printedCost": "3R",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "durability": 5
+    }
+  ],
+  [
+    "R069",
+    "Ember Palisade",
+    "Structure",
+    2,
+    0,
+    0,
+    "palisade",
+    "Once each turn when a friendly creature here blocks, prevent the next 1 damage to it this turn.",
+    "Common",
+    {
+      "printedCost": "1R",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "durability": 5
+    }
+  ],
+  [
+    "R070",
+    "Cinder Siegehand",
+    "Unit",
+    2,
+    2,
+    2,
+    "none",
+    "Siege 2.",
+    "Common",
+    {
+      "printedCost": "1R",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "siege": 2
+    }
+  ],
+  [
+    "R071",
+    "Ashram Breaker",
+    "Unit",
+    4,
+    4,
+    3,
+    "none",
+    "Siege 3.",
+    "Uncommon",
+    {
+      "printedCost": "3R",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "siege": 3
+    }
+  ],
+  [
+    "R072",
+    "Border Legionnaire",
+    "Unit",
+    3,
+    3,
+    2,
+    "legionnaire",
+    "Haste; once each own turn when this creature moves into an enemy-owned territory, +1 attack until cleanup.",
+    "Common",
+    {
+      "printedCost": "2R",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "R073",
+    "Breach the Gates",
+    "Spell",
+    3,
+    0,
+    0,
+    "breach",
+    "Deal 4 damage to target enemy structure.",
+    "Uncommon",
+    {
+      "printedCost": "2R",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "R074",
+    "Scorched Foundations",
+    "Spell",
+    4,
+    0,
+    0,
+    "foundations",
+    "Deal 2 damage to each enemy structure in target territory and 1 damage to each enemy creature there.",
+    "Rare",
+    {
+      "printedCost": "3R",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "R075",
+    "Siege Orders",
+    "Reaction",
+    2,
+    0,
+    0,
+    "siegeOrders",
+    "Target friendly creature gains Siege 2 until cleanup.",
+    "Common",
+    {
+      "printedCost": "1R",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "R076",
+    "Emergency Reinforcement",
+    "Reaction",
+    2,
+    0,
+    0,
+    "reinforce",
+    "Create an Ash Soldier in target owned, uncontested noncapital territory.",
+    "Uncommon",
+    {
+      "printedCost": "1R",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "G065",
+    "Rootwatch Barracks",
+    "Structure",
+    3,
+    0,
+    0,
+    "barracks",
+    "Forward deployment.",
+    "Uncommon",
+    {
+      "printedCost": "2G",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "durability": 6
+    }
+  ],
+  [
+    "G066",
+    "Living Rampart",
+    "Structure",
+    2,
+    0,
+    0,
+    "rampart",
+    "Friendly creatures here get +0/+1 while blocking or intercepting.",
+    "Common",
+    {
+      "printedCost": "1G",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "durability": 6
+    }
+  ],
+  [
+    "G067",
+    "Verdant Nursery",
+    "Structure",
+    3,
+    0,
+    0,
+    "nursery",
+    "At own End, if functioning, create a Sapling here.",
+    "Uncommon",
+    {
+      "printedCost": "2G",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "durability": 4
+    }
+  ],
+  [
+    "G068",
+    "Rootwell Grove",
+    "Structure",
+    3,
+    0,
+    0,
+    "outpost",
+    "During own Production, generate 1 Green resource (territory income cap).",
+    "Uncommon",
+    {
+      "printedCost": "2G",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "durability": 4
+    }
+  ],
+  [
+    "G069",
+    "Sanctuary of Renewal",
+    "Structure",
+    4,
+    0,
+    0,
+    "sanctuaryRenewal",
+    "During own Production, heal your player 2 if functioning.",
+    "Rare",
+    {
+      "printedCost": "3G",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "durability": 5
+    }
+  ],
+  [
+    "G070",
+    "Stonebark Ram",
+    "Unit",
+    3,
+    3,
+    3,
+    "none",
+    "Siege 1.",
+    "Common",
+    {
+      "printedCost": "2G",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "siege": 1
+    }
+  ],
+  [
+    "G071",
+    "Grove Mason",
+    "Unit",
+    2,
+    1,
+    3,
+    "mason",
+    "Exhaust: repair 2 damage from target friendly structure here.",
+    "Uncommon",
+    {
+      "printedCost": "1G",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "G072",
+    "Frontier Treant",
+    "Unit",
+    4,
+    3,
+    5,
+    "frontierTreant",
+    "Guardian. When summoned in an owned, uncontested noncapital territory, create a Sapling here.",
+    "Uncommon",
+    {
+      "printedCost": "3G",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "G073",
+    "Rebuild the Walls",
+    "Reaction",
+    2,
+    0,
+    0,
+    "repair3",
+    "Repair up to 3 damage from target friendly structure.",
+    "Common",
+    {
+      "printedCost": "1G",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "G074",
+    "Roots of Resistance",
+    "Reaction",
+    3,
+    0,
+    0,
+    "structureShield",
+    "Prevent next 3 damage to target friendly structure this turn.",
+    "Uncommon",
+    {
+      "printedCost": "2G",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "G075",
+    "Uproot Foundations",
+    "Spell",
+    4,
+    0,
+    0,
+    "uproot",
+    "Deal 5 damage to target enemy structure.",
+    "Uncommon",
+    {
+      "printedCost": "3G",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "G076",
+    "Settlement Bloom",
+    "Spell",
+    3,
+    0,
+    0,
+    "settlement",
+    "Put one +1/+1 counter on up to two distinct friendly creatures in target owned, uncontested noncapital territory.",
+    "Uncommon",
+    {
+      "printedCost": "2G",
+      "coloredCost": 1,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "N023",
+    "Stonewall Bastion",
+    "Structure",
+    3,
+    0,
+    0,
+    "stonewall",
+    "Once each turn when this structure is attacked, prevent next 2 damage to it this turn.",
+    "Uncommon",
+    {
+      "printedCost": "3",
+      "coloredCost": 0,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "durability": 7
+    }
+  ],
+  [
+    "N024",
+    "Frontier Workshop",
+    "Structure",
+    3,
+    0,
+    0,
+    "outpost",
+    "During own Production, generate 1 resource of commander color (territory income cap).",
+    "Uncommon",
+    {
+      "printedCost": "3",
+      "coloredCost": 0,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "durability": 5
+    }
+  ],
+  [
+    "N025",
+    "Siege Automaton",
+    "Unit",
+    4,
+    3,
+    4,
+    "none",
+    "Siege 2.",
+    "Uncommon",
+    {
+      "printedCost": "4",
+      "coloredCost": 0,
+      "versionIntroduced": "0.4.0",
+      "legendary": false,
+      "siege": 2
+    }
+  ],
+  [
+    "N026",
+    "Field Repairs",
+    "Reaction",
+    2,
+    0,
+    0,
+    "repair2",
+    "Repair 2 damage from target friendly structure.",
+    "Common",
+    {
+      "printedCost": "2",
+      "coloredCost": 0,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "N027",
+    "Supply Expedition",
+    "Spell",
+    2,
+    0,
+    0,
+    "supplyExpedition",
+    "Draw 1 card; if you control an uncontested noncapital territory, then draw 1 more and discard 1.",
+    "Common",
+    {
+      "printedCost": "2",
+      "coloredCost": 0,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "N028",
+    "Marching Orders",
+    "Spell",
+    2,
+    0,
+    0,
+    "compass",
+    "Grant target friendly creature one additional normal movement this turn; does not bypass summoning or readiness restrictions.",
+    "Uncommon",
+    {
+      "printedCost": "2",
+      "coloredCost": 0,
+      "versionIntroduced": "0.4.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W001",
+    "Dawnstone",
+    "Resource",
+    0,
+    0,
+    0,
+    "basic",
+    "Basic resource. Exhaust: generate one White resource.",
+    "Common",
+    {
+      "printedCost": "0",
+      "coloredCost": 0,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W002",
+    "Sunward Recruit",
+    "Unit",
+    1,
+    1,
+    2,
+    "none",
+    "No additional ability.",
+    "Common",
+    {
+      "printedCost": "W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W003",
+    "Sanctum Squire",
+    "Unit",
+    2,
+    2,
+    2,
+    "squire",
+    "When summoned, prevent the next 1 damage to another friendly creature here this turn, if eligible.",
+    "Common",
+    {
+      "printedCost": "1W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W004",
+    "Shieldline Guard",
+    "Unit",
+    2,
+    1,
+    4,
+    "guardian",
+    "Guardian.",
+    "Common",
+    {
+      "printedCost": "1W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W005",
+    "Dawnfield Scout",
+    "Unit",
+    2,
+    2,
+    1,
+    "haste",
+    "Haste.",
+    "Common",
+    {
+      "printedCost": "1W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W006",
+    "Chapel Attendant",
+    "Unit",
+    2,
+    1,
+    3,
+    "attendant",
+    "Exhaust: restore 2 player health.",
+    "Common",
+    {
+      "printedCost": "1W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W007",
+    "Silver Banneret",
+    "Unit",
+    3,
+    2,
+    3,
+    "banneret",
+    "Other friendly Soldier tokens here have +0/+1.",
+    "Uncommon",
+    {
+      "printedCost": "2W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W008",
+    "Oathbound Knight",
+    "Unit",
+    3,
+    3,
+    3,
+    "vigilance",
+    "Vigilance.",
+    "Uncommon",
+    {
+      "printedCost": "2W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W009",
+    "Sanctum Captain",
+    "Unit",
+    4,
+    3,
+    4,
+    "soldierWhite",
+    "When summoned, create a Soldier token here.",
+    "Uncommon",
+    {
+      "printedCost": "3W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W010",
+    "Merciful Warden",
+    "Unit",
+    3,
+    2,
+    4,
+    "wardenWhite",
+    "Guardian. When summoned, remove up to 2 marked damage from another friendly creature here.",
+    "Uncommon",
+    {
+      "printedCost": "2W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W011",
+    "Radiant Chaplain",
+    "Unit",
+    4,
+    2,
+    4,
+    "chaplain",
+    "Once each turn when you restore player health, create a Soldier token here.",
+    "Uncommon",
+    {
+      "printedCost": "3W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W012",
+    "Citadel Champion",
+    "Unit",
+    5,
+    4,
+    5,
+    "citadel",
+    "Vigilance. Other friendly creatures here have +0/+1 while defending.",
+    "Rare",
+    {
+      "printedCost": "3WW",
+      "coloredCost": 2,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W013",
+    "Dawnshield Titan",
+    "Unit",
+    7,
+    6,
+    8,
+    "titanWhite",
+    "Guardian. When summoned, prevent the next 3 damage to your player this turn.",
+    "Rare",
+    {
+      "printedCost": "5WW",
+      "coloredCost": 2,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W014",
+    "Oathkeeper Seraph",
+    "Unit",
+    6,
+    4,
+    6,
+    "lightwarden",
+    "When summoned, create a Lightwarden token here. No Flying in this release.",
+    "Rare",
+    {
+      "printedCost": "4WW",
+      "coloredCost": 2,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W015",
+    "Radiant Guard",
+    "Reaction",
+    1,
+    0,
+    0,
+    "radiantGuard",
+    "Prevent the next 2 damage to target friendly creature or your player this turn.",
+    "Common",
+    {
+      "printedCost": "W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W016",
+    "Sanctuary Veil",
+    "Reaction",
+    2,
+    0,
+    0,
+    "sanctuaryVeil",
+    "Target friendly creature gains Sanctuary until end of turn.",
+    "Uncommon",
+    {
+      "printedCost": "1W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W017",
+    "Stand Together",
+    "Reaction",
+    2,
+    0,
+    0,
+    "standTogether",
+    "Up to two distinct friendly creatures in one territory each gain +0/+2 this turn.",
+    "Common",
+    {
+      "printedCost": "1W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W018",
+    "Dawn Prayer",
+    "Spell",
+    2,
+    0,
+    0,
+    "healPlayer5",
+    "Restore 5 player health.",
+    "Common",
+    {
+      "printedCost": "1W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W019",
+    "Rally the Watch",
+    "Spell",
+    3,
+    0,
+    0,
+    "rallyWatch",
+    "Create two Soldier tokens in one controlled territory free of enemies.",
+    "Uncommon",
+    {
+      "printedCost": "2W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W020",
+    "Judgment of Steel",
+    "Reaction",
+    3,
+    0,
+    0,
+    "judgment",
+    "Deal 4 damage to target attacking or blocking enemy creature.",
+    "Uncommon",
+    {
+      "printedCost": "2W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W021",
+    "Sacred Repairs",
+    "Reaction",
+    2,
+    0,
+    0,
+    "repair3",
+    "Repair up to 3 damage on target friendly structure.",
+    "Common",
+    {
+      "printedCost": "1W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W022",
+    "Hold the Line",
+    "Reaction",
+    3,
+    0,
+    0,
+    "holdLine",
+    "Prevent the next 2 damage to each of up to two distinct friendly creatures in one territory this turn.",
+    "Uncommon",
+    {
+      "printedCost": "2W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W023",
+    "Renewed Oath",
+    "Spell",
+    3,
+    0,
+    0,
+    "renewedOath",
+    "Draw a card; if you control at least two uncontested non-capital territories, draw another.",
+    "Uncommon",
+    {
+      "printedCost": "2W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W024",
+    "Sanctum Barracks",
+    "Structure",
+    3,
+    0,
+    0,
+    "barracks",
+    "Enable standard forward deployment while functioning.",
+    "Uncommon",
+    {
+      "printedCost": "2W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false,
+      "durability": 6
+    }
+  ],
+  [
+    "W025",
+    "Dawnshield Tower",
+    "Structure",
+    3,
+    0,
+    0,
+    "dawnshield",
+    "First damage event to a local friendly blocker each turn: prevent 2 of that damage.",
+    "Uncommon",
+    {
+      "printedCost": "2W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false,
+      "durability": 5
+    }
+  ],
+  [
+    "W026",
+    "Chapel of Renewal",
+    "Structure",
+    4,
+    0,
+    0,
+    "chapel",
+    "During own Production while functioning, restore 3 player health.",
+    "Rare",
+    {
+      "printedCost": "3W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false,
+      "durability": 5
+    }
+  ],
+  [
+    "W027",
+    "Banner of Unity",
+    "Enchantment",
+    4,
+    0,
+    0,
+    "unity",
+    "Friendly Soldier and Lightwarden tokens have +1/+0.",
+    "Rare",
+    {
+      "printedCost": "3W",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "W028",
+    "Aurelia, the Dawnwarden",
+    "Commander",
+    5,
+    3,
+    6,
+    "aurelia",
+    "Guardian. Once each turn when another local friendly creature blocks or intercepts, prevent the next 2 damage to it this turn.",
+    "Mythic",
+    {
+      "printedCost": "3WW",
+      "coloredCost": 2,
+      "versionIntroduced": "0.6.0",
+      "legendary": true
+    }
+  ],
+  [
+    "W029",
+    "Seraphine, Voice of Unity",
+    "Commander",
+    4,
+    3,
+    4,
+    "seraphine",
+    "Once each own turn when one or more friendly tokens enter, create a Soldier token in Seraphine’s territory.",
+    "Mythic",
+    {
+      "printedCost": "2WW",
+      "coloredCost": 2,
+      "versionIntroduced": "0.6.0",
+      "legendary": true
+    }
+  ],
+  [
+    "W030",
+    "Garrick, Citadel Oathkeeper",
+    "Commander",
+    5,
+    4,
+    5,
+    "garrick",
+    "Your first structure cast each own turn costs 1 less generic. Once each own turn when a friendly structure resolves, restore 3 player health.",
+    "Mythic",
+    {
+      "printedCost": "3WW",
+      "coloredCost": 2,
+      "versionIntroduced": "0.6.0",
+      "legendary": true
+    }
+  ],
+  [
+    "U001",
+    "Aetherwell",
+    "Resource",
+    0,
+    0,
+    0,
+    "basic",
+    "Basic resource. Exhaust: generate one Blue resource.",
+    "Common",
+    {
+      "printedCost": "0",
+      "coloredCost": 0,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U002",
+    "Mist Initiate",
+    "Unit",
+    1,
+    1,
+    2,
+    "none",
+    "No additional ability.",
+    "Common",
+    {
+      "printedCost": "U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U003",
+    "Aether Scholar",
+    "Unit",
+    2,
+    1,
+    2,
+    "scholar",
+    "When summoned, draw a card, then discard a card.",
+    "Common",
+    {
+      "printedCost": "1U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U004",
+    "Mirror Scout",
+    "Unit",
+    2,
+    2,
+    1,
+    "haste",
+    "Haste.",
+    "Common",
+    {
+      "printedCost": "1U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U005",
+    "Mistbound Sentinel",
+    "Unit",
+    3,
+    2,
+    4,
+    "guardian",
+    "Guardian.",
+    "Common",
+    {
+      "printedCost": "2U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U006",
+    "Illusion Weaver",
+    "Unit",
+    3,
+    2,
+    2,
+    "illusionEntry",
+    "When summoned, create an Illusion token here.",
+    "Uncommon",
+    {
+      "printedCost": "2U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U007",
+    "Rune Analyst",
+    "Unit",
+    3,
+    1,
+    3,
+    "analyst",
+    "Exhaust: inspect and reorder the top two cards of your deck.",
+    "Uncommon",
+    {
+      "printedCost": "2U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U008",
+    "Tide of Thought Adept",
+    "Unit",
+    4,
+    2,
+    3,
+    "thoughtAdept",
+    "Once each own turn when you cast a reaction, draw a card, then discard a card.",
+    "Uncommon",
+    {
+      "printedCost": "3U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U009",
+    "Echo Archivist",
+    "Unit",
+    4,
+    2,
+    4,
+    "archivist",
+    "When summoned, draw a card.",
+    "Uncommon",
+    {
+      "printedCost": "3U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U010",
+    "Mirrorbound Captain",
+    "Unit",
+    4,
+    3,
+    3,
+    "mirrorCaptain",
+    "Other friendly Illusions here have +1/+0.",
+    "Uncommon",
+    {
+      "printedCost": "3U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U011",
+    "Aether Disruptor",
+    "Unit",
+    5,
+    3,
+    4,
+    "disruptor",
+    "When summoned, return target local enemy non-commander creature to its owner’s hand, if eligible.",
+    "Rare",
+    {
+      "printedCost": "3UU",
+      "coloredCost": 2,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U012",
+    "Veiled Colossus",
+    "Unit",
+    7,
+    6,
+    6,
+    "illusionTwo",
+    "When summoned, create two Illusion tokens here.",
+    "Rare",
+    {
+      "printedCost": "5UU",
+      "coloredCost": 2,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U013",
+    "Mistway Guide",
+    "Unit",
+    3,
+    2,
+    3,
+    "mistGuide",
+    "Exhaust: grant another local friendly creature one extra movement allowance this turn; own Development only.",
+    "Uncommon",
+    {
+      "printedCost": "2U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U014",
+    "Sapphire Savant",
+    "Unit",
+    6,
+    4,
+    5,
+    "savant",
+    "When summoned, inspect and reorder top three cards of your deck, then draw one.",
+    "Rare",
+    {
+      "printedCost": "4UU",
+      "coloredCost": 2,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U015",
+    "Arcane Denial",
+    "Reaction",
+    3,
+    0,
+    0,
+    "counterSpell",
+    "Counter target spell on the stack.",
+    "Uncommon",
+    {
+      "printedCost": "1UU",
+      "coloredCost": 2,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U016",
+    "Disrupt Summoning",
+    "Reaction",
+    2,
+    0,
+    0,
+    "counterSmall",
+    "Counter target creature or commander spell with printed total cost 3 or less.",
+    "Common",
+    {
+      "printedCost": "1U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U017",
+    "Unravel Design",
+    "Reaction",
+    3,
+    0,
+    0,
+    "counterStructure",
+    "Counter target structure or artifact spell.",
+    "Uncommon",
+    {
+      "printedCost": "2U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U018",
+    "Return to Mist",
+    "Reaction",
+    2,
+    0,
+    0,
+    "bounce",
+    "Return target non-commander creature to its owner’s hand.",
+    "Common",
+    {
+      "printedCost": "1U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U019",
+    "Arcane Retreat",
+    "Reaction",
+    1,
+    0,
+    0,
+    "retreat",
+    "Return target friendly creature to its owner’s hand.",
+    "Common",
+    {
+      "printedCost": "U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U020",
+    "Study the Aether",
+    "Spell",
+    3,
+    0,
+    0,
+    "draw2",
+    "Draw two cards.",
+    "Common",
+    {
+      "printedCost": "2U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U021",
+    "Foresee",
+    "Reaction",
+    1,
+    0,
+    0,
+    "foresee",
+    "Inspect and reorder top three cards of your deck.",
+    "Common",
+    {
+      "printedCost": "U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U022",
+    "Mirror Muster",
+    "Spell",
+    3,
+    0,
+    0,
+    "mirrorMuster",
+    "Create two Illusion tokens in a controlled territory free of enemies.",
+    "Uncommon",
+    {
+      "printedCost": "2U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U023",
+    "Binding Current",
+    "Reaction",
+    2,
+    0,
+    0,
+    "snare",
+    "Target enemy creature cannot move voluntarily until the end of its controller’s next turn.",
+    "Uncommon",
+    {
+      "printedCost": "1U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U024",
+    "Arcanum Barracks",
+    "Structure",
+    3,
+    0,
+    0,
+    "barracks",
+    "Enable standard forward deployment while functioning.",
+    "Uncommon",
+    {
+      "printedCost": "2U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false,
+      "durability": 5
+    }
+  ],
+  [
+    "U025",
+    "Sapphire Archive",
+    "Structure",
+    4,
+    0,
+    0,
+    "archive",
+    "During own Production while functioning, you may draw one card, then discard one.",
+    "Rare",
+    {
+      "printedCost": "3U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false,
+      "durability": 4
+    }
+  ],
+  [
+    "U026",
+    "Mistward Spire",
+    "Structure",
+    3,
+    0,
+    0,
+    "mistward",
+    "First enemy creature to enter here each turn cannot make another voluntary move this turn; triggered ability.",
+    "Uncommon",
+    {
+      "printedCost": "2U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false,
+      "durability": 4
+    }
+  ],
+  [
+    "U027",
+    "Mirror Lens",
+    "Relic",
+    3,
+    0,
+    0,
+    "mirrorLens",
+    "Pay 1, exhaust: create an Illusion token at your capital. Own Development only.",
+    "Uncommon",
+    {
+      "printedCost": "2U",
+      "coloredCost": 1,
+      "versionIntroduced": "0.6.0",
+      "legendary": false
+    }
+  ],
+  [
+    "U028",
+    "Vaelis, Master of the Stack",
+    "Commander",
+    5,
+    3,
+    4,
+    "vaelis",
+    "Once each turn, after you counter an opponent’s spell with a reaction you control, draw a card.",
+    "Mythic",
+    {
+      "printedCost": "3UU",
+      "coloredCost": 2,
+      "versionIntroduced": "0.6.0",
+      "legendary": true
+    }
+  ],
+  [
+    "U029",
+    "Miralith, Weaver of Echoes",
+    "Commander",
+    4,
+    2,
+    4,
+    "miralith",
+    "Once each own turn when you cast a non-token creature spell, create an Illusion token in Miralith’s territory.",
+    "Mythic",
+    {
+      "printedCost": "2UU",
+      "coloredCost": 2,
+      "versionIntroduced": "0.6.0",
+      "legendary": true
+    }
+  ],
+  [
+    "U030",
+    "Thessan, the Grand Archivist",
+    "Commander",
+    5,
+    3,
+    5,
+    "thessan",
+    "At your End step, if you cast at least two spells this turn, draw a card. Once each own turn, after you draw outside the Draw phase, you may inspect and reorder top two cards.",
+    "Mythic",
+    {
+      "printedCost": "3UU",
+      "coloredCost": 2,
+      "versionIntroduced": "0.6.0",
+      "legendary": true
+    }
+  ],
+  [
+    "B001",
+    "Gravestone",
+    "Resource",
+    0,
+    0,
+    0,
+    "basic",
+    "Basic resource. Exhaust: generate one Black resource.",
+    "Common",
+    {
+      "printedCost": "0",
+      "coloredCost": 0,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B002",
+    "Graveyard Rat",
+    "Unit",
+    1,
+    1,
+    1,
+    "rat",
+    "When this dies, restore 1 player health.",
+    "Common",
+    {
+      "printedCost": "B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B003",
+    "Hollow Acolyte",
+    "Unit",
+    2,
+    1,
+    3,
+    "acolyte",
+    "Exhaust, sacrifice another friendly creature: generate 1 Black resource. Resolve immediately as a resource ability.",
+    "Common",
+    {
+      "printedCost": "1B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B004",
+    "Boneblade Raider",
+    "Unit",
+    2,
+    2,
+    2,
+    "none",
+    "Gravecast 2B.",
+    "Common",
+    {
+      "printedCost": "1B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false,
+      "gravecast": 3
+    }
+  ],
+  [
+    "B005",
+    "Crypt Guardian",
+    "Unit",
+    3,
+    2,
+    4,
+    "guardian",
+    "Guardian.",
+    "Common",
+    {
+      "printedCost": "2B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B006",
+    "Graveborn Harvester",
+    "Unit",
+    4,
+    3,
+    4,
+    "harvester",
+    "Once each turn when another local friendly creature dies, restore 1 player health and put a +1/+1 counter on this.",
+    "Uncommon",
+    {
+      "printedCost": "3B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B007",
+    "Blood Pact Adept",
+    "Unit",
+    3,
+    2,
+    3,
+    "bloodPact",
+    "Pay 2 health and exhaust: draw a card. Activate only during your Development with empty stack.",
+    "Uncommon",
+    {
+      "printedCost": "2B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B008",
+    "Rotwood Stalker",
+    "Unit",
+    3,
+    3,
+    2,
+    "rotwood",
+    "When summoned, place 1 Corruption counter on target non-capital territory.",
+    "Common",
+    {
+      "printedCost": "2B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B009",
+    "Crypt Summoner",
+    "Unit",
+    4,
+    2,
+    3,
+    "cryptSummoner",
+    "When summoned, create two Hollow Thralls here.",
+    "Uncommon",
+    {
+      "printedCost": "3B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B010",
+    "Ashen Revenant",
+    "Unit",
+    4,
+    4,
+    3,
+    "none",
+    "Gravecast 4BB.",
+    "Uncommon",
+    {
+      "printedCost": "3B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false,
+      "gravecast": 6
+    }
+  ],
+  [
+    "B011",
+    "Soul Collector",
+    "Unit",
+    5,
+    3,
+    5,
+    "soulCollector",
+    "Once each turn when another friendly creature dies, drain opponent for 1.",
+    "Rare",
+    {
+      "printedCost": "3BB",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B012",
+    "Dread Legionnaire",
+    "Unit",
+    5,
+    4,
+    5,
+    "dreadLegion",
+    "When summoned, create a Grave Sentinel here.",
+    "Uncommon",
+    {
+      "printedCost": "4B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B013",
+    "Plaguebound Horror",
+    "Unit",
+    6,
+    5,
+    5,
+    "plaguebound",
+    "When summoned, put 1 Corruption counter on up to two distinct non-capital territories.",
+    "Rare",
+    {
+      "printedCost": "4BB",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B014",
+    "Lord of the Crypt",
+    "Unit",
+    7,
+    6,
+    6,
+    "lordCrypt",
+    "When summoned, resurrect target non-commander creature card with printed cost 3 or less to your capital.",
+    "Rare",
+    {
+      "printedCost": "5BB",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B015",
+    "Grave Offering",
+    "Spell",
+    2,
+    0,
+    0,
+    "graveOffering",
+    "Additional cost: sacrifice a friendly creature. Draw two cards.",
+    "Common",
+    {
+      "printedCost": "1B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B016",
+    "Blood Bargain",
+    "Spell",
+    1,
+    0,
+    0,
+    "bloodBargain",
+    "Additional cost: pay 2 health. Draw a card.",
+    "Common",
+    {
+      "printedCost": "B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B017",
+    "Soul Siphon",
+    "Reaction",
+    2,
+    0,
+    0,
+    "drain2",
+    "Drain opponent for 2.",
+    "Uncommon",
+    {
+      "printedCost": "1B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B018",
+    "Fatal Decree",
+    "Spell",
+    4,
+    0,
+    0,
+    "fatal",
+    "Destroy target enemy non-commander creature.",
+    "Uncommon",
+    {
+      "printedCost": "2BB",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B019",
+    "Raise the Fallen",
+    "Spell",
+    3,
+    0,
+    0,
+    "resurrect",
+    "Resurrect target non-commander creature card with printed cost 3 or less to your capital.",
+    "Uncommon",
+    {
+      "printedCost": "2B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B020",
+    "Grave Recall",
+    "Reaction",
+    1,
+    0,
+    0,
+    "graveRecall",
+    "Return target non-commander creature card from your discard to your hand.",
+    "Common",
+    {
+      "printedCost": "B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B021",
+    "Blight the Land",
+    "Spell",
+    2,
+    0,
+    0,
+    "blight",
+    "Put 2 Corruption counters on target non-capital territory.",
+    "Common",
+    {
+      "printedCost": "1B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B022",
+    "Final Tribute",
+    "Reaction",
+    2,
+    0,
+    0,
+    "tribute",
+    "Additional cost: sacrifice a friendly creature. Target enemy creature gets -2/-2 until end of turn.",
+    "Uncommon",
+    {
+      "printedCost": "1B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B023",
+    "March of Bones",
+    "Spell",
+    4,
+    0,
+    0,
+    "marchBones",
+    "Create two Hollow Thralls and one Grave Sentinel at your capital.",
+    "Uncommon",
+    {
+      "printedCost": "3B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B024",
+    "Hollow Barracks",
+    "Structure",
+    3,
+    0,
+    0,
+    "barracks",
+    "Enable normal forward deployment while functioning.",
+    "Uncommon",
+    {
+      "printedCost": "2B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false,
+      "durability": 6
+    }
+  ],
+  [
+    "B025",
+    "Crypt of Whispers",
+    "Structure",
+    4,
+    0,
+    0,
+    "crypt",
+    "At your End step, if functioning, create a Hollow Thrall here.",
+    "Rare",
+    {
+      "printedCost": "3B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false,
+      "durability": 5
+    }
+  ],
+  [
+    "B026",
+    "Blight Altar",
+    "Structure",
+    3,
+    0,
+    0,
+    "blightAltar",
+    "At your Production, if functioning, place 1 Corruption counter on target non-capital territory.",
+    "Uncommon",
+    {
+      "printedCost": "2B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false,
+      "durability": 4
+    }
+  ],
+  [
+    "B027",
+    "Covenant of Ashes",
+    "Enchantment",
+    4,
+    0,
+    0,
+    "covenant",
+    "Once each turn when a friendly nontoken creature dies, draw a card, then lose 1 health (not damage or a payment).",
+    "Rare",
+    {
+      "printedCost": "3B",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "B028",
+    "Morvath, Lord of the Fallen",
+    "Commander",
+    5,
+    4,
+    5,
+    "morvath",
+    "Once each own turn, when another nontoken friendly creature dies, you may pay 2 health. If paid, create a Hollow Thrall in Morvath’s territory.",
+    "Mythic",
+    {
+      "printedCost": "3BB",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": true
+    }
+  ],
+  [
+    "B029",
+    "Nyssara, the Graveweaver",
+    "Commander",
+    4,
+    2,
+    4,
+    "nyssara",
+    "Once each own turn during Development with empty stack: pay 2B and exhaust Nyssara; return target non-commander creature card with printed cost 3 or less from your discard to your capital.",
+    "Mythic",
+    {
+      "printedCost": "2BB",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": true
+    }
+  ],
+  [
+    "B030",
+    "Vhalek, Crown of Blight",
+    "Commander",
+    5,
+    4,
+    5,
+    "vhalek",
+    "Once each own turn, when you cast your first reaction or spell that targets an enemy creature or non-capital territory, place one Corruption counter on target non-capital territory. At your End step, if you control a corrupted territory, drain opponent for 1.",
+    "Mythic",
+    {
+      "printedCost": "3BB",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": true
+    }
+  ],
+  [
+    "P001",
+    "Riftstone",
+    "Resource",
+    0,
+    0,
+    0,
+    "basic",
+    "Basic resource. Exhaust: generate one Purple resource.",
+    "Common",
+    {
+      "printedCost": "0",
+      "coloredCost": 0,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P002",
+    "Void Initiate",
+    "Unit",
+    1,
+    1,
+    2,
+    "none",
+    "No additional ability.",
+    "Common",
+    {
+      "printedCost": "P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P003",
+    "Rift Scout",
+    "Unit",
+    2,
+    2,
+    1,
+    "haste",
+    "Haste.",
+    "Common",
+    {
+      "printedCost": "1P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P004",
+    "Phase Adept",
+    "Unit",
+    2,
+    1,
+    3,
+    "phaseAdept",
+    "Pay 1P and exhaust: phase out another local friendly creature. Activate in Development with empty stack.",
+    "Uncommon",
+    {
+      "printedCost": "1P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P005",
+    "Astral Sentinel",
+    "Unit",
+    3,
+    2,
+    4,
+    "guardian",
+    "Guardian.",
+    "Common",
+    {
+      "printedCost": "2P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P006",
+    "Void Caller",
+    "Unit",
+    3,
+    2,
+    2,
+    "voidEntry",
+    "When summoned, create a Voidling here.",
+    "Common",
+    {
+      "printedCost": "2P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P007",
+    "Riftway Stalker",
+    "Unit",
+    4,
+    3,
+    3,
+    "riftStalker",
+    "When summoned, teleport another eligible local friendly creature to a non-capital territory.",
+    "Uncommon",
+    {
+      "printedCost": "3P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P008",
+    "Chronicle Scribe",
+    "Unit",
+    3,
+    2,
+    2,
+    "scribe",
+    "When summoned, schedule a draw of one card at your next Preparation.",
+    "Uncommon",
+    {
+      "printedCost": "2P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P009",
+    "Echo Warden",
+    "Unit",
+    4,
+    2,
+    4,
+    "echoWarden",
+    "Once each turn when another local friendly creature phases in, draw a card.",
+    "Uncommon",
+    {
+      "printedCost": "3P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P010",
+    "Dimensional Hunter",
+    "Unit",
+    5,
+    4,
+    3,
+    "dimHunter",
+    "When summoned, temporarily exile target local non-commander enemy creature until your next Preparation.",
+    "Rare",
+    {
+      "printedCost": "3PP",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P011",
+    "Voidglass Oracle",
+    "Unit",
+    4,
+    2,
+    4,
+    "voidOracle",
+    "At your End step, schedule creation of a Voidling at your capital next Preparation.",
+    "Uncommon",
+    {
+      "printedCost": "3P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P012",
+    "Riftborne Colossus",
+    "Unit",
+    7,
+    6,
+    6,
+    "voidTwo",
+    "When summoned, create two Voidlings here.",
+    "Rare",
+    {
+      "printedCost": "5PP",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P013",
+    "Astral Marauder",
+    "Unit",
+    5,
+    4,
+    4,
+    "marauder",
+    "Haste. Once each own turn when this teleports, it gains +2 attack until end of turn.",
+    "Uncommon",
+    {
+      "printedCost": "4P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P014",
+    "Paradox Titan",
+    "Unit",
+    7,
+    5,
+    7,
+    "paradoxTitan",
+    "Guardian. When summoned, schedule exile of target non-commander enemy creature at your next Preparation.",
+    "Rare",
+    {
+      "printedCost": "5PP",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P015",
+    "Dimensional Step",
+    "Reaction",
+    2,
+    0,
+    0,
+    "teleport",
+    "Teleport target eligible friendly creature to target non-capital territory.",
+    "Common",
+    {
+      "printedCost": "1P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P016",
+    "Phase Veil",
+    "Reaction",
+    1,
+    0,
+    0,
+    "phaseFriendly",
+    "Phase out target friendly creature.",
+    "Uncommon",
+    {
+      "printedCost": "P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P017",
+    "Void Sentence",
+    "Spell",
+    5,
+    0,
+    0,
+    "exile",
+    "Exile target non-commander enemy creature.",
+    "Rare",
+    {
+      "printedCost": "3PP",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P018",
+    "Rift Prison",
+    "Spell",
+    3,
+    0,
+    0,
+    "tempExile",
+    "Temporarily exile target non-commander enemy creature until your next Preparation.",
+    "Uncommon",
+    {
+      "printedCost": "2P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P019",
+    "Echo of Tomorrow",
+    "Spell",
+    2,
+    0,
+    0,
+    "scheduleDraw2",
+    "Schedule a draw of two cards at your next Preparation.",
+    "Common",
+    {
+      "printedCost": "1P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P020",
+    "Temporal Strike",
+    "Spell",
+    3,
+    0,
+    0,
+    "scheduleDamage",
+    "Schedule 4 damage to target enemy creature at your next Preparation.",
+    "Uncommon",
+    {
+      "printedCost": "2P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P021",
+    "Dimensional Muster",
+    "Spell",
+    3,
+    0,
+    0,
+    "dimMuster",
+    "Create two Voidlings in target controlled non-capital territory free of enemies.",
+    "Common",
+    {
+      "printedCost": "2P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P022",
+    "Rift Reversal",
+    "Reaction",
+    3,
+    0,
+    0,
+    "phaseEnemy",
+    "Phase out target non-commander enemy creature until its controller’s next Preparation.",
+    "Uncommon",
+    {
+      "printedCost": "2P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P023",
+    "Reality Fracture",
+    "Spell",
+    4,
+    0,
+    0,
+    "fracture",
+    "Temporarily exile up to two distinct non-commander enemy creatures in one territory until your next Preparation.",
+    "Uncommon",
+    {
+      "printedCost": "3P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P024",
+    "Riftgate Barracks",
+    "Structure",
+    3,
+    0,
+    0,
+    "barracks",
+    "Enable normal forward deployment while functioning.",
+    "Uncommon",
+    {
+      "printedCost": "2P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false,
+      "durability": 5
+    }
+  ],
+  [
+    "P025",
+    "Astral Observatory",
+    "Structure",
+    4,
+    0,
+    0,
+    "observatory",
+    "At your Production, if functioning, schedule a draw of one card at your next Preparation.",
+    "Rare",
+    {
+      "printedCost": "3P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false,
+      "durability": 4
+    }
+  ],
+  [
+    "P026",
+    "Voidward Spire",
+    "Structure",
+    3,
+    0,
+    0,
+    "voidward",
+    "Once each turn when an enemy creature enters this territory, you may phase out target friendly creature here.",
+    "Uncommon",
+    {
+      "printedCost": "2P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false,
+      "durability": 5
+    }
+  ],
+  [
+    "P027",
+    "Paradox Engine",
+    "Relic",
+    4,
+    0,
+    0,
+    "paradoxEngine",
+    "Pay 2 and exhaust: schedule creation of a Voidling at your capital next Preparation. Activate only during your Development with empty stack.",
+    "Rare",
+    {
+      "printedCost": "3P",
+      "coloredCost": 1,
+      "versionIntroduced": "0.7.0",
+      "legendary": false
+    }
+  ],
+  [
+    "P028",
+    "Xyrel, the Riftwalker",
+    "Commander",
+    4,
+    3,
+    4,
+    "xyrel",
+    "Once each own turn during Development with empty stack: pay 1P and exhaust Xyrel; teleport another eligible friendly creature to a non-capital territory.",
+    "Mythic",
+    {
+      "printedCost": "2PP",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": true
+    }
+  ],
+  [
+    "P029",
+    "Ilyth, Keeper of the Void",
+    "Commander",
+    5,
+    3,
+    5,
+    "ilyth",
+    "Once each turn when a nontoken enemy creature moves from battlefield to exile due to an effect you control, create a Voidling in Ilyth’s territory.",
+    "Mythic",
+    {
+      "printedCost": "3PP",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": true
+    }
+  ],
+  [
+    "P030",
+    "Chronara, the Unwritten",
+    "Commander",
+    5,
+    2,
+    6,
+    "chronara",
+    "At your End step, if you cast at least two spells this turn, schedule a draw of two cards at your next Preparation.",
+    "Mythic",
+    {
+      "printedCost": "3PP",
+      "coloredCost": 2,
+      "versionIntroduced": "0.7.0",
+      "legendary": true
+    }
+  ]
+]
