@@ -1,2 +1,5 @@
 # Territory system
 Canonical indexes: 0 Emberhold, 1 Wildwood, 2 Ironridge Mine, 3 Ancient Crossroads, 4 Rootspire. IDs in `src/cards.js`; both capitals connect to 1/2/3 and each frontier connects to 0/4. Owned neutral territory stays owned after evacuation. Any opposing occupation disables income; capture requires only one side present at both personal Dominion checkpoints and no interruption. Wildwood and Ironridge each produce one temporary resource in commander's color; Crossroads offers optional draw one/discard one during Production. Capitals cannot capture and always generate base resource. Structure mechanics deferred to v0.4.
+
+## v0.7.0 cumulative supplement
+See `RELEASE_AUDIT_v0.7.0.md`, `COLOR_IDENTITIES.md`, `ONLINE_PROTOCOL.md`, `expansion-catalog.json`, `src/cards.js`, `src/game.js`, `tests/expansion.test.js` and the current README. This supplement supersedes earlier release counts and deployment version; older sections describe historical baseline. Both formats and both maps are supported; ruleset 0.7.0 archives incompatible earlier matches.
